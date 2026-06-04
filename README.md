@@ -6,21 +6,23 @@ Public-interest grievance navigation for India — RTI, CPGRAMS, e-Jagriti, NHRC
 
 ## GitHub Pages (free hosting)
 
-Repository: **[github.com/soumyadeepdas/DNDAAMJUNTA](https://github.com/soumyadeepdas/DNDAAMJUNTA)**
+Repository: **[github.com/SoumyadeepDas/DNDAAMJUNTA](https://github.com/SoumyadeepDas/DNDAAMJUNTA)**
 
-1. Push from your Mac Terminal (GitHub login required once):
+Your GitHub username is **SoumyadeepDas** (not `soumyadeepdas`).
+
+1. Create the repo (if missing): [github.com/new](https://github.com/new) → name **DNDAAMJUNTA** → Public → Create (no README).
+
+2. Push:
    ```bash
    cd "/Users/soumyadeepdas/Documents/DND SAMARITAN "
-   git remote set-url origin https://github.com/soumyadeepdas/DNDAAMJUNTA.git
    git push -u origin main
    ```
-   If your GitHub username is not `soumyadeepdas`, replace it in the URL above.
+   - **Username:** `SoumyadeepDas`
+   - **Password:** Personal Access Token (`ghp_...`) — not your GitHub password
 
-2. On GitHub: **Settings → Pages → Build and deployment**
-   - Source: **Deploy from a branch**
-   - Branch: **main** / folder **/** (root)
+3. **Settings → Pages** → Branch **main** → folder **/** (root)
 
-3. Site URL: `https://soumyadeepdas.github.io/DNDAAMJUNTA/`
+4. Live site: **https://soumyadeepdas.github.io/DNDAAMJUNTA/**
 
 ### Custom domain (after you register)
 

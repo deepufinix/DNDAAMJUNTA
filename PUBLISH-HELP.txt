@@ -1,0 +1,52 @@
+FIX FOR "fatal: Authentication failed"
+=====================================
+
+This is NOT an fTk error — Git shows: fatal: Authentication failed
+
+WHAT WENT WRONG
+---------------
+You pasted TWO lines when Git asked only for "Username":
+  cd "/Users/soumyadeepdas/Documents/DND SAMARITAN "
+  git push -u origin main
+
+Git used that whole text as your username → login failed.
+
+CORRECT WAY (do ONE step at a time)
+-----------------------------------
+
+STEP A — Create a GitHub token (2 minutes)
+1. Open: https://github.com/settings/tokens
+2. "Generate new token" → "Generate new token (classic)"
+3. Note: DNDAAMJUNTA publish
+4. Check box: repo
+5. Generate → COPY the token (starts with ghp_)
+
+STEP B — Push (Terminal or publish.command)
+
+1. Open Terminal. Type ONLY this, press Enter:
+   cd "/Users/soumyadeepdas/Documents/DND SAMARITAN "
+
+2. Type ONLY this, press Enter:
+   git push -u origin main
+
+3. Username for 'https://github.com':
+   Type: soumyadeepdas
+   (or YOUR real GitHub username — not the cd command!)
+   Press Enter
+
+4. Password for 'https://...':
+   PASTE the token from Step A (ghp_xxxx...)
+   Nothing will show as you type — that is normal
+   Press Enter
+
+STEP C — Publish website
+1. https://github.com/soumyadeepdas/DNDAAMJUNTA
+2. Settings → Pages
+3. Branch: main, Folder: / (root) → Save
+4. Open: https://soumyadeepdas.github.io/DNDAAMJUNTA/
+
+ALTERNATIVE — GitHub Desktop (no token typing)
+1. Download: https://desktop.github.com
+2. Sign in → File → Add Local Repository
+3. Choose folder: Documents → DND SAMARITAN 
+4. Publish repository → name DNDAAMJUNTA
