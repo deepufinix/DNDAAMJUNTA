@@ -1,0 +1,2165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Samaritan – Free Grievance Guidance & Paralegal Help India</title>
+  <meta name="description" content="The Samaritan helps Indians file RTI, CPGRAMS, e-Jagriti, NHRC and more. NGO spirit: free consultation, honest paralegal support at minimal cost. WhatsApp +91 70066 80923." />
+  <meta name="theme-color" content="#0f2d5e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="The Samaritan" />
+  <meta property="og:title" content="The Samaritan — Grievance Help for Every Indian" />
+  <meta property="og:description" content="DnD: Do Not Disturb the Aam Junta. Free guidance on RTI, CPGRAMS, e-Jagriti, NHRC. WhatsApp +91 70066 80923." />
+  <meta property="og:type" content="website" />
+  <!-- Update when domain is live: <link rel="canonical" href="https://yourdomain.in/" /> -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy:   #0f2d5e;
+      --blue:   #1a4fa0;
+      --sky:    #2e86de;
+      --gold:   #e6a817;
+      --saffron:#f37021;
+      --green:  #25d366;
+      --light:  #f4f7fb;
+      --white:  #ffffff;
+      --text:   #1e2a3a;
+      --muted:  #5e6e85;
+      --border: #dde4ef;
+      --radius: 14px;
+      --shadow: 0 4px 24px rgba(15,45,94,.10);
+      --shadow-hover: 0 8px 36px rgba(15,45,94,.18);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 80px;
+      scroll-padding-bottom: 80px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--light);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    /* ── TOPBAR ── */
+    .topbar {
+      background: var(--navy);
+      color: #ccd6f6;
+      font-size: .78rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: .45rem 2rem;
+      flex-wrap: wrap;
+      gap: .5rem;
+    }
+    .topbar a { color: var(--gold); text-decoration: none; font-weight: 600; }
+    .topbar a:hover { text-decoration: underline; }
+
+    /* ── NAVBAR ── */
+    nav {
+      background: var(--white);
+      border-bottom: 3px solid var(--saffron);
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      box-shadow: 0 2px 12px rgba(0,0,0,.08);
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: .8rem 1.5rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      text-decoration: none;
+    }
+    .logo-icon {
+      width: 44px;
+      height: 44px;
+      background: linear-gradient(135deg, var(--navy), var(--sky));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+    }
+    .logo-text { line-height: 1.2; }
+    .logo-text .brand { font-size: 1.2rem; font-weight: 800; color: var(--navy); }
+    .logo-text .tagline { font-size: .72rem; color: var(--muted); font-weight: 500; letter-spacing: .04em; }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: .4rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      display: block;
+      padding: .5rem 1.1rem;
+      border-radius: 50px;
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+      border: 1.5px solid transparent;
+      transition: background .25s, color .25s, border-color .25s, box-shadow .25s, transform .2s;
+      letter-spacing: .01em;
+    }
+    .nav-links a:hover {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+      box-shadow: 0 3px 12px rgba(15,45,94,.18);
+      transform: translateY(-1px);
+    }
+    .nav-links a.active {
+      background: var(--navy);
+      color: #fff;
+      border-color: var(--navy);
+      box-shadow: 0 3px 12px rgba(15,45,94,.18);
+    }
+
+    .wa-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      background: var(--green);
+      color: #fff !important;
+      padding: .5rem 1.1rem;
+      border-radius: 50px;
+      font-size: .85rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity .2s, transform .2s;
+      white-space: nowrap;
+    }
+    .wa-btn:hover { opacity: .9; transform: translateY(-1px); }
+
+    /* ── HERO ── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #163c78 50%, #1c5192 100%);
+      color: #fff;
+      padding: 5rem 1.5rem 4rem;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+      pointer-events: none;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      background: rgba(255,255,255,.12);
+      border: 1px solid rgba(255,255,255,.2);
+      border-radius: 50px;
+      padding: .35rem 1rem;
+      font-size: .8rem;
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      letter-spacing: .05em;
+      color: inherit;
+      transition: background .2s, border-color .2s, transform .2s;
+    }
+    .hero-badge:hover {
+      background: rgba(255,255,255,.22);
+      border-color: rgba(255,255,255,.45);
+      transform: translateY(-1px);
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.2;
+      max-width: 800px;
+      margin: 0 auto 1.2rem;
+    }
+    .hero h1 span { color: var(--gold); }
+    .hero p {
+      font-size: 1.05rem;
+      color: rgba(255,255,255,.82);
+      max-width: 640px;
+      margin: 0 auto 2.2rem;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      background: var(--saffron);
+      color: #fff;
+      padding: .75rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: .95rem;
+      text-decoration: none;
+      transition: transform .2s, opacity .2s;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+    }
+    .btn-primary:hover { transform: translateY(-2px); opacity: .92; }
+    .btn-secondary {
+      background: rgba(255,255,255,.12);
+      border: 1.5px solid rgba(255,255,255,.35);
+      color: #fff;
+      padding: .75rem 1.8rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: .95rem;
+      text-decoration: none;
+      transition: background .2s;
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+    }
+    .btn-secondary:hover { background: rgba(255,255,255,.2); }
+
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      margin-top: 3rem;
+      flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-num { font-size: 1.7rem; font-weight: 800; color: var(--gold); }
+    .stat-label { font-size: .78rem; color: rgba(255,255,255,.7); text-transform: uppercase; letter-spacing: .07em; }
+
+    /* ── SECTIONS ── */
+    section { padding: 4.5rem 1.5rem; }
+    .container { max-width: 1200px; margin: 0 auto; }
+
+    .section-header { text-align: center; margin-bottom: 3rem; }
+    .section-tag {
+      display: inline-block;
+      background: #e8f0fe;
+      color: var(--blue);
+      font-size: .75rem;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .3rem .9rem;
+      border-radius: 50px;
+      margin-bottom: .9rem;
+    }
+    .section-header h2 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: .6rem;
+    }
+    .section-header p { color: var(--muted); font-size: .97rem; max-width: 560px; margin: 0 auto; }
+
+    /* ── PORTAL GRID ── */
+    .portal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+    .portal-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1.5px solid var(--border);
+      padding: 1.6rem;
+      box-shadow: var(--shadow);
+      transition: box-shadow .25s, transform .25s, border-color .25s;
+      display: flex;
+      flex-direction: column;
+    }
+    .portal-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+      border-color: var(--sky);
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1rem;
+    }
+    .card-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      flex-shrink: 0;
+    }
+    .card-title { font-size: 1.05rem; font-weight: 700; color: var(--navy); line-height: 1.3; }
+    .card-subtitle { font-size: .78rem; color: var(--muted); font-weight: 500; margin-top: .15rem; }
+    .card-desc { font-size: .88rem; color: #4a5568; flex: 1; margin-bottom: 1.2rem; }
+    .card-steps { margin-bottom: 1.2rem; }
+    .card-steps h4 { font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); font-weight: 700; margin-bottom: .5rem; }
+    .card-steps ol { padding-left: 1.2rem; }
+    .card-steps li { font-size: .83rem; color: var(--text); margin-bottom: .25rem; }
+    .card-meta {
+      display: flex;
+      gap: .5rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.1rem;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .3rem;
+      font-size: .73rem;
+      font-weight: 600;
+      padding: .22rem .65rem;
+      border-radius: 50px;
+    }
+    .badge-free { background: #d4edda; color: #155724; }
+    .badge-online { background: #cce5ff; color: #004085; }
+    .badge-urgent { background: #fff3cd; color: #856404; }
+    .badge-toll { background: #f8d7da; color: #721c24; }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: .4rem;
+      background: linear-gradient(135deg, var(--blue), var(--sky));
+      color: #fff;
+      padding: .6rem 1.2rem;
+      border-radius: 8px;
+      font-size: .85rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: opacity .2s, transform .2s;
+      align-self: flex-start;
+    }
+    .card-link:hover { opacity: .88; transform: translateX(2px); }
+
+    /* Color themes for icons */
+    .ic-orange { background: #fff4e5; }
+    .ic-blue   { background: #e8f0fe; }
+    .ic-red    { background: #fde8e8; }
+    .ic-green  { background: #e6f9ef; }
+    .ic-purple { background: #f3e8ff; }
+    .ic-teal   { background: #e0f7fa; }
+    .ic-yellow { background: #fffde7; }
+    .ic-pink   { background: #fce4ec; }
+
+    /* ── HOW IT WORKS ── */
+    #how { background: var(--navy); color: #fff; }
+    #how .section-tag { background: rgba(255,255,255,.12); color: #fff; }
+    #how .section-header h2 { color: #fff; }
+    #how .section-header p { color: rgba(255,255,255,.7); }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+    }
+    .step-card {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      padding: 1.8rem 1.4rem;
+      text-align: center;
+      position: relative;
+    }
+    .step-num {
+      width: 44px;
+      height: 44px;
+      background: var(--saffron);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.1rem;
+      margin: 0 auto 1rem;
+    }
+    .step-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: .5rem; }
+    .step-card p { font-size: .85rem; color: rgba(255,255,255,.7); }
+
+    /* ── HELPLINES ── */
+    .helpline-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.2rem;
+    }
+    .helpline-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 1.5px solid var(--border);
+      padding: 1.3rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      box-shadow: var(--shadow);
+      transition: box-shadow .2s, transform .2s;
+    }
+    .helpline-card:hover { box-shadow: var(--shadow-hover); transform: translateY(-2px); }
+    .helpline-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.35rem;
+      flex-shrink: 0;
+    }
+    .helpline-info { flex: 1; }
+    .helpline-info h4 { font-size: .9rem; font-weight: 700; color: var(--navy); }
+    .helpline-info .num { font-size: 1.3rem; font-weight: 800; color: var(--sky); letter-spacing: .04em; }
+    .helpline-info p { font-size: .75rem; color: var(--muted); }
+
+    /* ── FAQ ── */
+    #faq { background: var(--white); }
+    .faq-list { max-width: 800px; margin: 0 auto; }
+    .faq-item {
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      margin-bottom: .9rem;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.1rem 1.4rem;
+      font-size: .95rem;
+      font-weight: 600;
+      color: var(--navy);
+      text-align: left;
+      gap: 1rem;
+    }
+    .faq-q:hover { background: var(--light); }
+    .faq-chevron { font-size: 1rem; transition: transform .3s; flex-shrink: 0; }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .faq-a {
+      display: none;
+      padding: 0 1.4rem 1.1rem;
+      font-size: .88rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .faq-item.open .faq-a { display: block; }
+
+    /* ── CONTACT SECTION ── */
+    #contact { background: linear-gradient(135deg, #e8f0fe 0%, #f4f7fb 100%); }
+    .contact-wrapper {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+    @media (max-width: 768px) { .contact-wrapper { grid-template-columns: 1fr; } }
+    .contact-text h2 { font-size: 1.9rem; font-weight: 800; color: var(--navy); margin-bottom: .8rem; }
+    .contact-text p { color: var(--muted); font-size: .95rem; margin-bottom: 1.5rem; }
+    .contact-channels { display: flex; flex-direction: column; gap: .85rem; }
+    .channel {
+      display: flex;
+      align-items: center;
+      gap: .9rem;
+      background: var(--white);
+      border-radius: 12px;
+      padding: .9rem 1.2rem;
+      border: 1.5px solid var(--border);
+      text-decoration: none;
+      color: var(--text);
+      transition: box-shadow .2s, transform .2s;
+    }
+    .channel:hover { box-shadow: var(--shadow-hover); transform: translateX(4px); }
+    .channel-ico {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+    .channel-info h4 { font-size: .9rem; font-weight: 700; color: var(--navy); }
+    .channel-info p { font-size: .78rem; color: var(--muted); }
+
+    .wa-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      border: 2px solid var(--green);
+      padding: 2rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    .wa-card .wa-circle {
+      width: 80px;
+      height: 80px;
+      background: #e7faf1;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      margin: 0 auto 1.2rem;
+    }
+    .wa-card h3 { font-size: 1.2rem; font-weight: 800; color: var(--navy); margin-bottom: .4rem; }
+    .wa-card p { font-size: .87rem; color: var(--muted); margin-bottom: 1.5rem; }
+    .wa-card .phone-num {
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--green);
+      margin-bottom: 1.3rem;
+      letter-spacing: .04em;
+    }
+    .wa-big-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .6rem;
+      background: var(--green);
+      color: #fff;
+      padding: .85rem 2rem;
+      border-radius: 50px;
+      font-weight: 800;
+      font-size: 1rem;
+      text-decoration: none;
+      width: 100%;
+      transition: opacity .2s, transform .2s;
+    }
+    .wa-big-btn:hover { opacity: .9; transform: translateY(-2px); }
+    .wa-note { font-size: .74rem; color: var(--muted); margin-top: .8rem; }
+
+    /* ── DISCLAIMER ── */
+    .disclaimer-bar {
+      background: #fff8e1;
+      border-top: 3px solid var(--gold);
+      padding: 1.2rem 1.5rem;
+      text-align: center;
+      font-size: .82rem;
+      color: #5d4037;
+    }
+    .disclaimer-bar strong { color: #b71c1c; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,.75);
+      padding: 3rem 1.5rem 1.5rem;
+    }
+    .footer-grid {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      margin-bottom: 2.5rem;
+    }
+    @media (max-width: 768px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 480px) { .footer-grid { grid-template-columns: 1fr; } }
+
+    .footer-brand .brand-name { font-size: 1.3rem; font-weight: 800; color: #fff; margin-bottom: .4rem; }
+    .footer-brand p { font-size: .83rem; line-height: 1.7; }
+    footer h4 { font-size: .85rem; font-weight: 700; color: #fff; text-transform: uppercase; letter-spacing: .07em; margin-bottom: .9rem; }
+    footer ul { list-style: none; }
+    footer ul li { margin-bottom: .5rem; }
+    footer ul li a { color: rgba(255,255,255,.65); font-size: .84rem; text-decoration: none; transition: color .2s; }
+    footer ul li a:hover { color: var(--gold); }
+    .footer-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      border-top: 1px solid rgba(255,255,255,.12);
+      padding-top: 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .5rem;
+      font-size: .78rem;
+    }
+    .tricolor-bar {
+      height: 4px;
+      background: linear-gradient(to right, #FF9933 33.33%, #FFFFFF 33.33% 66.66%, #138808 66.66%);
+    }
+
+    /* ── FLOATING WA ── */
+    .float-wa {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 9999;
+      width: 58px;
+      height: 58px;
+      background: var(--green);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      box-shadow: 0 6px 20px rgba(37,211,102,.45);
+      text-decoration: none;
+      transition: transform .25s, box-shadow .25s;
+      animation: pulse-wa 2.5s infinite;
+    }
+    .float-wa:hover { transform: scale(1.12); box-shadow: 0 10px 30px rgba(37,211,102,.6); }
+    @keyframes pulse-wa {
+      0%,100% { box-shadow: 0 6px 20px rgba(37,211,102,.45); }
+      50%      { box-shadow: 0 6px 28px rgba(37,211,102,.75), 0 0 0 10px rgba(37,211,102,.1); }
+    }
+
+    /* ── BACK TO TOP ── */
+    #back-to-top {
+      position: fixed;
+      bottom: 5.8rem;
+      right: 1.6rem;
+      z-index: 9998;
+      width: 44px;
+      height: 44px;
+      background: var(--navy);
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      box-shadow: 0 4px 14px rgba(15,45,94,.30);
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .35s, transform .35s, background .2s;
+      pointer-events: none;
+    }
+    #back-to-top.visible {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    #back-to-top:hover { background: var(--sky); }
+
+    .card-actions { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: auto; }
+    .card-link-help {
+      display: inline-flex; align-items: center; gap: .35rem;
+      padding: .6rem 1rem; border-radius: 8px; font-size: .85rem; font-weight: 700;
+      text-decoration: none; border: 1.5px solid var(--green); color: var(--green); background: #e8faf0;
+      transition: background .2s, color .2s;
+    }
+    .card-link-help:hover { background: var(--green); color: #fff; }
+
+    /* ── FINDER ── */
+    #finder { background: #fff; }
+    .finder-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: .75rem;
+      max-width: 900px;
+      margin: 0 auto 1.5rem;
+    }
+    .finder-btn {
+      min-height: 88px;
+      padding: 1rem .75rem;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      background: var(--light);
+      cursor: pointer;
+      text-align: center;
+      font-size: .82rem;
+      font-weight: 600;
+      color: var(--navy);
+      transition: border-color .2s, background .2s, transform .2s, box-shadow .2s;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .finder-btn:hover, .finder-btn:focus-visible {
+      border-color: var(--sky);
+      background: #fff;
+      box-shadow: var(--shadow);
+      transform: translateY(-2px);
+      outline: none;
+    }
+    .finder-btn .fi { font-size: 1.6rem; display: block; margin-bottom: .35rem; }
+    .finder-result {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 1.25rem 1.5rem;
+      background: linear-gradient(135deg, #e8f4fd, #f4f7fb);
+      border: 1.5px solid #b8d4f0;
+      border-radius: var(--radius);
+      display: none;
+    }
+    .finder-result.show { display: block; }
+    .finder-result h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: .5rem; }
+    .finder-result p { font-size: .88rem; color: var(--muted); margin-bottom: 1rem; }
+    .finder-result-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+
+    /* ── MISSION ── */
+    #mission { background: linear-gradient(180deg, #fff 0%, var(--light) 100%); }
+    .mission-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .mission-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+    .mission-card h3 { font-size: 1rem; color: var(--navy); margin-bottom: .5rem; }
+    .mission-card p { font-size: .88rem; color: var(--muted); }
+
+    /* ── ABOUT ── */
+    #about {
+      background: linear-gradient(165deg, #0f2d5e 0%, #1a3d6e 42%, #1c5192 100%);
+      color: #fff;
+      position: relative;
+      overflow: hidden;
+    }
+    #about::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 20% 0%, rgba(230,168,23,.12), transparent 55%);
+      pointer-events: none;
+    }
+    #about .container { position: relative; z-index: 1; }
+    #about .section-tag { background: rgba(255,255,255,.12); color: #fff; }
+    #about .section-header h2 { color: #fff; }
+    #about .section-header p { color: rgba(255,255,255,.78); }
+
+    .dnd-badge {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: .25rem;
+      margin: 0 auto 2rem;
+      padding: 1.25rem 2rem;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: var(--radius);
+      background: rgba(0,0,0,.15);
+      max-width: 520px;
+      width: 100%;
+    }
+    .dnd-badge .dnd-letters {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 6vw, 3rem);
+      font-weight: 700;
+      letter-spacing: .12em;
+      color: var(--gold);
+    }
+    .dnd-badge .dnd-full {
+      font-size: .95rem;
+      font-weight: 600;
+      color: rgba(255,255,255,.95);
+      text-align: center;
+      line-height: 1.4;
+    }
+    .dnd-badge .dnd-sub {
+      font-size: .78rem;
+      color: rgba(255,255,255,.65);
+      text-align: center;
+      letter-spacing: .04em;
+    }
+
+    .about-prose {
+      max-width: 720px;
+      margin: 0 auto 2.5rem;
+      font-size: 1.02rem;
+      line-height: 1.85;
+      color: rgba(255,255,255,.9);
+    }
+    .about-prose p { margin-bottom: 1.35rem; }
+    .about-prose p:last-child { margin-bottom: 0; }
+    .about-prose strong { color: #fff; font-weight: 700; }
+    .about-prose em { color: var(--gold); font-style: normal; font-weight: 600; }
+
+    .about-quote {
+      max-width: 680px;
+      margin: 2rem auto 2.5rem;
+      padding: 1.5rem 1.75rem;
+      border-left: 4px solid var(--saffron);
+      background: rgba(255,255,255,.06);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+      line-height: 1.55;
+      color: #fff;
+      font-style: italic;
+    }
+
+    .about-pillars {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+      margin-bottom: 2.5rem;
+    }
+    .about-pillar {
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+    }
+    .about-pillar h4 {
+      font-size: .95rem;
+      color: var(--gold);
+      margin-bottom: .5rem;
+      display: flex;
+      align-items: center;
+      gap: .4rem;
+    }
+    .about-pillar p { font-size: .86rem; color: rgba(255,255,255,.78); line-height: 1.65; }
+
+    .about-pledge {
+      max-width: 800px;
+      margin: 0 auto;
+      padding: 1.75rem 1.5rem;
+      background: rgba(255,255,255,.1);
+      border: 1px solid rgba(230,168,23,.35);
+      border-radius: var(--radius);
+      text-align: center;
+    }
+    .about-pledge h3 {
+      font-size: 1.15rem;
+      margin-bottom: .75rem;
+      color: var(--gold);
+    }
+    .about-pledge p {
+      font-size: .9rem;
+      color: rgba(255,255,255,.85);
+      line-height: 1.75;
+      margin-bottom: 1.25rem;
+    }
+    .about-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      justify-content: center;
+    }
+    .about-cta-row a {
+      padding: .7rem 1.4rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: .88rem;
+      text-decoration: none;
+      transition: transform .2s, opacity .2s;
+    }
+    .about-cta-wa { background: var(--green); color: #fff; }
+    .about-cta-light { background: #fff; color: var(--navy); }
+
+    /* ── PRICING ── */
+    #pricing { background: var(--navy); color: #fff; }
+    #pricing .section-tag { background: rgba(255,255,255,.12); color: #fff; }
+    #pricing .section-header h2 { color: #fff; }
+    #pricing .section-header p { color: rgba(255,255,255,.75); }
+    .pricing-note {
+      text-align: center;
+      font-size: .9rem;
+      color: rgba(255,255,255,.85);
+      max-width: 640px;
+      margin: 0 auto 2rem;
+      line-height: 1.7;
+    }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    .price-card {
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.15);
+      border-radius: var(--radius);
+      padding: 1.6rem;
+      display: flex;
+      flex-direction: column;
+    }
+    .price-card.featured { border-color: var(--gold); background: rgba(230,168,23,.12); }
+    .price-card h3 { font-size: 1.1rem; margin-bottom: .25rem; }
+    .price-amount { font-size: 2rem; font-weight: 800; color: var(--gold); margin: .5rem 0; }
+    .price-amount small { font-size: .85rem; font-weight: 500; color: rgba(255,255,255,.6); }
+    .price-card ul { list-style: none; flex: 1; margin: 1rem 0; }
+    .price-card li {
+      font-size: .84rem;
+      color: rgba(255,255,255,.8);
+      padding: .35rem 0 .35rem 1.2rem;
+      position: relative;
+    }
+    .price-card li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 700; }
+    .price-cta {
+      display: block;
+      text-align: center;
+      padding: .75rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: .9rem;
+      text-decoration: none;
+      margin-top: .5rem;
+    }
+    .price-cta-primary { background: var(--saffron); color: #fff; }
+    .price-cta-outline { border: 1.5px solid rgba(255,255,255,.4); color: #fff; }
+    .compare-bar {
+      margin-top: 2rem;
+      padding: 1rem 1.25rem;
+      background: rgba(0,0,0,.2);
+      border-radius: var(--radius);
+      font-size: .82rem;
+      color: rgba(255,255,255,.75);
+      text-align: center;
+    }
+
+    /* ── MOBILE NAV ── */
+    .menu-toggle {
+      display: none;
+      width: 44px; height: 44px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      background: #fff;
+      cursor: pointer;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 0;
+    }
+    .menu-toggle span {
+      display: block;
+      width: 20px;
+      height: 2px;
+      background: var(--navy);
+      border-radius: 2px;
+      transition: transform .25s, opacity .25s;
+    }
+    body.menu-open .menu-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    body.menu-open .menu-toggle span:nth-child(2) { opacity: 0; }
+    body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      top: 0;
+      z-index: 1000;
+      background: rgba(15,45,94,.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s;
+    }
+    .mobile-drawer.open { display: block; opacity: 1; pointer-events: auto; }
+    .drawer-panel {
+      position: absolute;
+      top: 0; right: 0;
+      width: min(320px, 88vw);
+      height: 100%;
+      background: #fff;
+      padding: 5rem 1.25rem 2rem;
+      box-shadow: -8px 0 32px rgba(0,0,0,.15);
+      transform: translateX(100%);
+      transition: transform .35s cubic-bezier(.4,0,.2,1);
+      overflow-y: auto;
+    }
+    .mobile-drawer.open .drawer-panel { transform: translateX(0); }
+    .drawer-links { list-style: none; }
+    .drawer-links li { margin-bottom: .5rem; }
+    .drawer-links a {
+      display: block;
+      padding: .85rem 1rem;
+      border-radius: 12px;
+      font-weight: 600;
+      color: var(--navy);
+      text-decoration: none;
+      font-size: 1rem;
+      border: 1.5px solid var(--border);
+    }
+    .drawer-links a:hover, .drawer-links a.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .drawer-wa {
+      display: flex;
+      margin-top: 1.5rem;
+      justify-content: center;
+    }
+
+    .mobile-bottom-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 9997;
+      background: #fff;
+      border-top: 1px solid var(--border);
+      padding: .5rem .75rem calc(.5rem + env(safe-area-inset-bottom));
+      box-shadow: 0 -4px 20px rgba(0,0,0,.08);
+      gap: .5rem;
+    }
+    .mobile-bottom-bar a {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: .4rem;
+      padding: .75rem .5rem;
+      border-radius: 12px;
+      font-size: .8rem;
+      font-weight: 700;
+      text-decoration: none;
+      min-height: 48px;
+    }
+    .mbb-wa { background: var(--green); color: #fff; }
+    .mbb-call { background: var(--navy); color: #fff; }
+    .mbb-help { background: var(--light); color: var(--navy); border: 1.5px solid var(--border); }
+
+    .portal-search {
+      max-width: 480px;
+      margin: 0 auto 2rem;
+      position: relative;
+    }
+    .portal-search input {
+      width: 100%;
+      padding: .9rem 1rem .9rem 2.8rem;
+      border: 1.5px solid var(--border);
+      border-radius: 50px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+    .portal-search input:focus { outline: none; border-color: var(--sky); box-shadow: 0 0 0 3px rgba(46,134,222,.15); }
+    .portal-search::before {
+      content: '🔍';
+      position: absolute;
+      left: 1rem;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 1rem;
+      pointer-events: none;
+    }
+    .portal-card.hidden { display: none; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      .nav-links, .nav-inner > .wa-btn { display: none; }
+      .menu-toggle { display: flex; }
+      .nav-inner { padding: .65rem 1rem; }
+      .mobile-bottom-bar { display: flex; }
+      body { padding-bottom: 72px; }
+      #back-to-top { bottom: calc(5.5rem + env(safe-area-inset-bottom)); }
+      .float-wa { bottom: calc(4.5rem + env(safe-area-inset-bottom)); }
+      .hero { padding: 3.5rem 1rem 3rem; }
+      .topbar { padding: .4rem 1rem; justify-content: center; text-align: center; }
+      .topbar span { display: none; }
+      section { padding: 3rem 1rem; }
+      .finder-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 480px) {
+      .hero-stats { gap: 1.2rem; }
+      .stat-num { font-size: 1.4rem; }
+      .card-actions { flex-direction: column; }
+      .card-actions a { width: 100%; justify-content: center; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { animation: none !important; transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Indian tricolour top bar -->
+<div class="tricolor-bar"></div>
+
+<!-- Topbar -->
+<div class="topbar">
+  <span>🇮🇳 &nbsp;The Samaritan — Public-interest paralegal guidance &nbsp;|&nbsp; Goodwill first · Nominal fees only when you need hands-on help</span>
+  <a href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help%20with%20a%20grievance." target="_blank" rel="noopener">💬 +91 70066 80923</a>
+</div>
+
+<!-- Mobile drawer -->
+<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+  <div class="drawer-panel">
+    <ul class="drawer-links">
+      <li><a href="#finder">Find My Path</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#portals">Portals</a></li>
+      <li><a href="#pricing">Support &amp; Fees</a></li>
+      <li><a href="#how">How It Works</a></li>
+      <li><a href="#helplines">Helplines</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="wa-btn drawer-wa" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help." target="_blank" rel="noopener">WhatsApp The Samaritan</a>
+  </div>
+</div>
+
+<!-- Navbar -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a class="logo" href="#top">
+      <div class="logo-icon">🤝</div>
+      <div class="logo-text">
+        <div class="brand">The Samaritan</div>
+        <div class="tagline">DnD · Do Not Disturb the Aam Junta</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#finder">Find Path</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#portals">Portals</a></li>
+      <li><a href="#pricing">Fees</a></li>
+      <li><a href="#how">Process</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="wa-btn" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help." target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      Chat on WhatsApp
+    </a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="top">
+  <a href="#finder" class="hero-badge" style="text-decoration:none; cursor:pointer;">🤝 &nbsp;NOT A LAW FIRM — A CITIZEN HELPLINE WITH EXPERIENCE</a>
+  <h1>Lost in <span>Grievance Portals?</span><br/>We Walk You Through.</h1>
+  <p>Experienced associates help you choose the right government channel — RTI, CPGRAMS, e-Jagriti, NHRC and more. Start free on WhatsApp. Pay only if you want us to draft, file, or follow up for you — at a fraction of market rates.</p>
+  <div class="hero-actions">
+    <a href="#finder" class="btn-primary">🧭 What Is My Issue?</a>
+    <a href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20free%20guidance%20on%20my%20grievance." class="btn-secondary" target="_blank" rel="noopener">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      WhatsApp — Free First Chat
+    </a>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><div class="stat-num">12+</div><div class="stat-label">Govt Portals Mapped</div></div>
+    <div class="stat"><div class="stat-num">₹0</div><div class="stat-label">Initial Consultation</div></div>
+    <div class="stat"><div class="stat-num">24 Hrs</div><div class="stat-label">Response Aim</div></div>
+    <div class="stat"><div class="stat-num">NGO</div><div class="stat-label">Spirit · Not Profit-First</div></div>
+  </div>
+</header>
+
+<!-- ═══════════════════════ FINDER ═══════════════════════ -->
+<section id="finder">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Start Here</div>
+      <h2>What Happened to You?</h2>
+      <p>Tap your situation — we show the right portal and how The Samaritan can help.</p>
+    </div>
+    <div class="finder-grid" role="group" aria-label="Issue categories">
+      <button type="button" class="finder-btn" data-issue="consumer"><span class="fi">🛒</span>Bad product / refund</button>
+      <button type="button" class="finder-btn" data-issue="court"><span class="fi">⚖️</span>Need consumer court</button>
+      <button type="button" class="finder-btn" data-issue="govt"><span class="fi">🏛️</span>Govt not responding</button>
+      <button type="button" class="finder-btn" data-issue="rti"><span class="fi">📋</span>Want information (RTI)</button>
+      <button type="button" class="finder-btn" data-issue="rights"><span class="fi">🕊️</span>Human rights abuse</button>
+      <button type="button" class="finder-btn" data-issue="corruption"><span class="fi">🔍</span>Corruption / bribe</button>
+      <button type="button" class="finder-btn" data-issue="cyber"><span class="fi">💻</span>Online fraud / scam</button>
+      <button type="button" class="finder-btn" data-issue="labour"><span class="fi">👷</span>Salary / job issue</button>
+    </div>
+    <div class="finder-result" id="finder-result" role="status"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ MISSION ═══════════════════════ -->
+<section id="mission">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Why The Samaritan</div>
+      <h2>More Goodwill Than Any “Legal” Website</h2>
+      <p>We know these processes inside out — RTI timelines, CPGRAMS appeals, e-Jagriti filings, NHRC formats. Our associates have done this for years. You stay in control; we remove confusion.</p>
+    </div>
+    <div class="mission-grid">
+      <div class="mission-card">
+        <h3>🎯 Every click → real help</h3>
+        <p>Portals link to official government sites. Stuck? One tap opens WhatsApp with your issue category pre-filled so we can guide you in minutes.</p>
+      </div>
+      <div class="mission-card">
+        <h3>📱 Built for mobile India</h3>
+        <p>Large touch targets, bottom quick-actions on Android &amp; iPhone, simple menu — designed for someone filing a complaint on a ₹10,000 phone at midnight.</p>
+      </div>
+      <div class="mission-card">
+        <h3>⚖️ Paralegal, not predator</h3>
+        <p>We are not a law firm. We do not chase ambulance-fee cases. Optional paid support covers drafting and filing labour — priced below typical advocates because volume and goodwill matter more than extraction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ ABOUT US ═══════════════════════ -->
+<section id="about">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">About Us</div>
+      <h2>Who We Are — And Why We Exist</h2>
+      <p>The Samaritan is the public face of a longer story. The roots run deeper: <strong>DnD</strong>.</p>
+    </div>
+
+    <div class="dnd-badge">
+      <div class="dnd-letters">D n D</div>
+      <div class="dnd-full">Do Not Disturb the Aam Junta</div>
+      <div class="dnd-sub">We are awakened — so that ordinary citizens are left in peace to live, while injustice is confronted with clarity, not noise.</div>
+    </div>
+
+    <div class="about-prose">
+      <p>
+        For years, our associates have done the unglamorous work that actually moves democracies: <strong>deep research</strong>, patient documentation, and <strong>consistent, resilient effort</strong> aimed not at headlines but at <em>policy</em>. We have seen rules shift — sometimes inch by inch, sometimes after years — because someone refused to treat fatigue as defeat. That is the spirit behind our name. <strong>DnD</strong> is not indifference; it is a promise to the <em>aam junta</em>: we will not add to your disturbance. We will stand in the gap so you are not alone against systems that were never designed to feel kind on the first visit.
+      </p>
+      <p>
+        There is no people more historically <strong>awakened and spiritual</strong> than Indians — at home and across the diaspora. That consciousness is not abstract. It is the same force that sustains families through decades of paperwork, the same dignity that walks into a government office with hope despite yesterday’s silence. We honour that. <strong>The Samaritan</strong> is simply how we serve today: a hand on the map, a voice on WhatsApp, a shield when the path turns hostile.
+      </p>
+      <p>
+        Much of what you navigate is still shaped by <strong>colonial-era procedure and inherited bias</strong> — forms that confuse, timelines that exhaust, and mechanisms that are legally available yet emotionally brutal. The Constitution and successive laws gave you RTI, consumer commissions, CPGRAMS, NHRC, e-Jagriti, and more. The <strong>judiciary and government redressal channels exist</strong>; they are not fiction. But the journey is almost always <strong>prolonged and fatiguing</strong>. That is not your failure. That is the texture of systemic change. And it is precisely through thousands of such journeys — filed, appealed, tracked, reopened — that the machine slowly learns to bend toward justice.
+      </p>
+    </div>
+
+    <blockquote class="about-quote">
+      If you have conviction, we are with you. Move with integrity, and the universe has a way of tagging along — not as magic, but as momentum gathered one truthful step at a time.
+    </blockquote>
+
+    <div class="about-prose">
+      <p>
+        We are <strong>not anti-government</strong>. We are <strong>for government</strong> — for the republic you already fund and vote for — working better. When ideas from citizens are clear, evidence-backed, and politically literate, we have, at times, <strong>liaised with policymakers</strong> to help translate them into drafts, amendments, and administrative fixes that scale beyond a single complaint. The complaint you bring may be personal; the pattern it reveals may be national. We treat both with seriousness.
+      </p>
+    </div>
+
+    <div class="about-pillars">
+      <div class="about-pillar">
+        <h4>🛡️ Your sanity &amp; anonymity</h4>
+        <p>Minimal-cost support exists for <strong>sustenance</strong>, not profit — so we can keep doing this work and stay effective in policy arenas. Where needed, we help you proceed with discretion, reducing exposure to the backlash a few corrupt actors may try when challenged.</p>
+      </div>
+      <div class="about-pillar">
+        <h4>⚖️ Mechanisms, not miracles</h4>
+        <p>We guide you through official portals and lawful escalation — RTI, grievance systems, commissions — so your fight remains defensible, documented, and hard to dismiss as “noise.”</p>
+      </div>
+      <div class="about-pillar">
+        <h4>🌱 Policy over posture</h4>
+        <p>We care less about performative outrage and more about outcomes: a refund secured, a file reopened, a circular revised, a habit of accountability reinforced.</p>
+      </div>
+      <div class="about-pillar">
+        <h4>🤝 Conviction welcomed</h4>
+        <p>Whether you are a student, a pensioner, a whistle-blower, or a professional with a spreadsheet of evidence — if you are willing to stay the course, we match your seriousness with ours.</p>
+      </div>
+    </div>
+
+    <div class="about-pledge">
+      <h3>Our pledge on fees</h3>
+      <p>
+        The first conversation is free. When you ask us to draft, file, or follow through, the modest fees we quote are calibrated for <strong>sustenance and effectiveness</strong> — not extraction. Government charges (RTI fees, court fees, stamps) are yours, paid directly to authorities; we do not mark them up. Our aim is that you leave the process with your <strong>sanity intact</strong>, your <strong>identity protected where possible</strong>, and your case positioned so the system must respond — while we continue the longer work of making such responses ordinary rather than exceptional.
+      </p>
+      <div class="about-cta-row">
+        <a class="about-cta-wa" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%20(DnD)%20%E2%80%94%20I%20read%20About%20Us%20and%20want%20to%20speak%20with%20conviction." target="_blank" rel="noopener">Speak with us on WhatsApp</a>
+        <a class="about-cta-light" href="#finder">Find your path →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ PRICING ═══════════════════════ -->
+<section id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Honest Fees</div>
+      <h2>What It Costs — Government vs The Samaritan</h2>
+    </div>
+    <p class="pricing-note">
+      <strong>Government portals are free or nominal</strong> (e.g. RTI ₹10, e-Jagriti court fee by claim size).
+      <strong>Our first consultation is always ₹0.</strong> You only pay if you ask us to do the paperwork — and even then, fees are set to cover associate time, not to maximize profit.
+    </p>
+    <div class="pricing-grid">
+      <div class="price-card featured">
+        <h3>Free — DIY with guidance</h3>
+        <div class="price-amount">₹0 <small>always</small></div>
+        <ul>
+          <li>WhatsApp / call: which portal to use</li>
+          <li>Checklist of documents &amp; deadlines</li>
+          <li>Links to official filing pages</li>
+          <li>Appeal route if first complaint fails</li>
+        </ul>
+        <a class="price-cta price-cta-primary" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20want%20FREE%20guidance%20only." target="_blank" rel="noopener">Start Free on WhatsApp</a>
+      </div>
+      <div class="price-card">
+        <h3>Paralegal — draft &amp; file</h3>
+        <div class="price-amount">₹499–₹2,499 <small>typical</small></div>
+        <ul>
+          <li>RTI / CPGRAMS / NCH complaint drafting</li>
+          <li>e-Jagriti document pack &amp; upload assist</li>
+          <li>Evidence indexing &amp; synopsis</li>
+          <li>vs ₹5,000–₹25,000+ many agents charge</li>
+        </ul>
+        <a class="price-cta price-cta-outline" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help%20DRAFTING%20and%20filing%20my%20complaint." target="_blank" rel="noopener">Ask for a quote</a>
+      </div>
+      <div class="price-card">
+        <h3>Follow-through — escalation</h3>
+        <div class="price-amount">On merit <small>quote</small></div>
+        <ul>
+          <li>First appeal / second appeal prep</li>
+          <li>Tracking, reminders, reopening CPGRAMS</li>
+          <li>Coordination with DLSA where eligible</li>
+          <li>Only when DIY + free tier are insufficient</li>
+        </ul>
+        <a class="price-cta price-cta-outline" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20my%20case%20needs%20ESCALATION%20support." target="_blank" rel="noopener">Discuss escalation</a>
+      </div>
+    </div>
+    <div class="compare-bar">
+      Typical lawyer consultation: ₹2,000–₹10,000+ &nbsp;|&nbsp; The Samaritan: free direction first, paid hands-on only if you choose — government fees paid by you directly to authorities, never marked up by us.
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ PORTALS ═══════════════════════ -->
+<section id="portals" style="background:#f4f7fb;">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Official Government Portals</div>
+      <h2>Choose Your Grievance Portal</h2>
+      <p>Official Government of India platforms — plus a Samaritan help button on every card if you want us beside you.</p>
+    </div>
+    <div class="portal-search">
+      <input type="search" id="portal-search" placeholder="Search: RTI, consumer, NHRC, cyber…" autocomplete="off" aria-label="Search portals" />
+    </div>
+    <div class="portal-grid">
+
+      <!-- RTI -->
+      <div class="portal-card" id="portal-rti" data-keywords="rti information right to know central government">
+        <div class="card-top">
+          <div class="card-icon ic-orange">📋</div>
+          <div>
+            <div class="card-title">RTI Online – Right to Information</div>
+            <div class="card-subtitle">DoPT, Government of India</div>
+          </div>
+        </div>
+        <p class="card-desc">File RTI applications and First Appeals against any Central Government Ministry, Department or Public Authority. Get information within 30 days by law.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Register/Login at rtionline.gov.in</li>
+            <li>Select the concerned Ministry / Department</li>
+            <li>Write your question clearly and precisely</li>
+            <li>Pay ₹10 fee (BPL citizens exempt)</li>
+            <li>Submit and save your Registration Number</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-online">🌐 Online</span>
+          <span class="badge badge-free">₹10 Filing Fee</span>
+          <span class="badge badge-urgent">30-day Response</span>
+        </div>
+        <a class="card-link" href="https://rtionline.gov.in" target="_blank" rel="noopener noreferrer">Visit RTI Portal →</a>
+      </div>
+
+      <!-- Consumer Helpline / INGRAM -->
+      <div class="portal-card" id="portal-nch" data-keywords="consumer nch 1915 product service refund">
+        <div class="card-top">
+          <div class="card-icon ic-blue">🛒</div>
+          <div>
+            <div class="card-title">National Consumer Helpline (NCH)</div>
+            <div class="card-subtitle">Dept. of Consumer Affairs, GoI</div>
+          </div>
+        </div>
+        <p class="card-desc">Lodge complaints against companies, e-commerce platforms, banks, insurance, telecom or any service provider. Call 1915 (toll-free) or file online via INGRAM portal.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Visit consumerhelpline.gov.in or call 1915</li>
+            <li>Register and select complaint category</li>
+            <li>Describe your grievance with evidence (bills, screenshots)</li>
+            <li>Submit and get a Docket Number</li>
+            <li>Track resolution via portal or app</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-online">📱 App Available</span>
+          <span class="badge badge-toll">📞 1915</span>
+        </div>
+        <a class="card-link" href="https://consumerhelpline.gov.in" target="_blank" rel="noopener noreferrer">Visit NCH Portal →</a>
+      </div>
+
+      <!-- e-Jagriti -->
+      <div class="portal-card" id="portal-jagriti" data-keywords="e-jagriti edaakhil consumer court commission ncdrc">
+        <div class="card-top">
+          <div class="card-icon ic-red">⚖️</div>
+          <div>
+            <div class="card-title">e-Jagriti – Consumer Court Filing</div>
+            <div class="card-subtitle">Dept. of Consumer Affairs · Replaces e-Daakhil (Jan 2025)</div>
+          </div>
+        </div>
+        <p class="card-desc">India's unified next-gen platform for consumer justice — replaced e-Daakhil, CONFONET & NCDRC-CMS on 1 Jan 2025. File at District, State or National Consumer Commission online. No lawyer needed for most claims.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Visit e-jagriti.gov.in and register via OTP</li>
+            <li>Click "File New Case" → "Consumer Complaint"</li>
+            <li>Enter case details, party info & claim amount</li>
+            <li>Upload documents (Index, Proforma, Affidavit etc.) as PDF</li>
+            <li>Pay court fee online and submit — get Reference Number</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">₹0 for &lt;₹5L claims</span>
+          <span class="badge badge-online">🌐 Online + Virtual Hearings</span>
+          <span class="badge badge-urgent">670+ Commissions</span>
+        </div>
+        <a class="card-link" href="https://e-jagriti.gov.in" target="_blank" rel="noopener noreferrer">Visit e-Jagriti →</a>
+      </div>
+
+      <!-- CPGRAMS -->
+      <div class="portal-card" id="portal-cpgrams" data-keywords="cpgrams pgportal government grievance public">
+        <div class="card-top">
+          <div class="card-icon ic-green">🏛️</div>
+          <div>
+            <div class="card-title">CPGRAMS – Public Grievances</div>
+            <div class="card-subtitle">Cabinet Secretariat, GoI</div>
+          </div>
+        </div>
+        <p class="card-desc">The central government's flagship grievance system. Covers all Central Ministries and State Governments. Get a response within 30 days with tracking capability.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Visit pgportal.gov.in</li>
+            <li>Click "Lodge Public Grievance"</li>
+            <li>Select Ministry/Department</li>
+            <li>Describe grievance with prior complaint details</li>
+            <li>Upload documents, submit & note Registration ID</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-online">🌐 Online + UMANG</span>
+          <span class="badge badge-urgent">30-day Mandate</span>
+        </div>
+        <a class="card-link" href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer">Visit CPGRAMS →</a>
+      </div>
+
+      <!-- NHRC -->
+      <div class="portal-card" id="portal-nhrc" data-keywords="nhrc human rights police custody">
+        <div class="card-top">
+          <div class="card-icon ic-purple">🕊️</div>
+          <div>
+            <div class="card-title">NHRC – Human Rights Complaints</div>
+            <div class="card-subtitle">National Human Rights Commission</div>
+          </div>
+        </div>
+        <p class="card-desc">File complaints for violation of human rights by State or its agents — police atrocities, custodial deaths, bonded labour, trafficking, denial of rights to marginalized communities.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Visit nhrc.nic.in → Lodge Complaint</li>
+            <li>Fill in the HRCNet complaint form</li>
+            <li>Describe incident with date, place and officials involved</li>
+            <li>Attach supporting documents/evidence</li>
+            <li>Track complaint status with Registration Number</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-online">🌐 Online</span>
+          <span class="badge badge-urgent">Commission Review</span>
+        </div>
+        <a class="card-link" href="https://nhrc.nic.in" target="_blank" rel="noopener noreferrer">Visit NHRC →</a>
+      </div>
+
+      <!-- Lokpal -->
+      <div class="portal-card" id="portal-lokpal" data-keywords="lokpal corruption bribe public servant">
+        <div class="card-top">
+          <div class="card-icon ic-yellow">🔍</div>
+          <div>
+            <div class="card-title">Lokpal – Anti-Corruption Complaints</div>
+            <div class="card-subtitle">Lokpal of India</div>
+          </div>
+        </div>
+        <p class="card-desc">File corruption complaints against public servants including Members of Parliament, Ministers, Group A officers and other central government officials.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Visit lokpalonline.gov.in</li>
+            <li>Register with Aadhaar / valid ID proof</li>
+            <li>Provide details of the public servant and act of corruption</li>
+            <li>Attach documentary evidence</li>
+            <li>Submit — anonymous complaints are NOT accepted</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-online">🌐 Online</span>
+          <span class="badge badge-urgent">Statutory Body</span>
+        </div>
+        <a class="card-link" href="https://lokpalonline.gov.in" target="_blank" rel="noopener noreferrer">Visit Lokpal Portal →</a>
+      </div>
+
+      <!-- Cyber Crime -->
+      <div class="portal-card" id="portal-cyber" data-keywords="cyber crime fraud 1930 scam upi">
+        <div class="card-top">
+          <div class="card-icon ic-teal">💻</div>
+          <div>
+            <div class="card-title">Cyber Crime Reporting Portal</div>
+            <div class="card-subtitle">MHA, Government of India</div>
+          </div>
+        </div>
+        <p class="card-desc">Report online financial fraud, cyber crime, digital harassment, child abuse content and other internet crimes. Call 1930 immediately for financial fraud recovery.</p>
+        <div class="card-steps">
+          <h4>How to Report</h4>
+          <ol>
+            <li>Call 1930 immediately for financial cyber fraud</li>
+            <li>Or visit cybercrime.gov.in</li>
+            <li>Select crime category (Financial / Other Crimes)</li>
+            <li>Provide transaction details, screenshots</li>
+            <li>File FIR at nearest police station if needed</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-toll">📞 1930 (Urgent)</span>
+          <span class="badge badge-online">🌐 24×7</span>
+        </div>
+        <a class="card-link" href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">Visit Cybercrime Portal →</a>
+      </div>
+
+      <!-- Labour Grievances -->
+      <div class="portal-card" id="portal-labour" data-keywords="labour wages epf esic employment samadhan">
+        <div class="card-top">
+          <div class="card-icon ic-pink">👷</div>
+          <div>
+            <div class="card-title">Labour Samadhan – Worker Grievances</div>
+            <div class="card-subtitle">Ministry of Labour & Employment</div>
+          </div>
+        </div>
+        <p class="card-desc">Address workplace disputes, wage theft, wrongful termination, EPF/ESIC issues, occupational hazards, and violations of labour laws by employers.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Visit samadhan.labour.gov.in</li>
+            <li>Register as a Worker/Employee</li>
+            <li>Select applicable labour law category</li>
+            <li>Enter employer and incident details</li>
+            <li>Submit; Labour Commissioner will follow up</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-online">🌐 Online</span>
+          <span class="badge badge-urgent">Labour Commission</span>
+        </div>
+        <a class="card-link" href="https://samadhan.labour.gov.in" target="_blank" rel="noopener noreferrer">Visit Labour Samadhan →</a>
+      </div>
+
+      <!-- Railway (RailMadad) -->
+      <div class="portal-card">
+        <div class="card-top">
+          <div class="card-icon ic-blue">🚂</div>
+          <div>
+            <div class="card-title">RailMadad – Railway Complaints</div>
+            <div class="card-subtitle">Indian Railways, Ministry of Railways</div>
+          </div>
+        </div>
+        <p class="card-desc">File complaints about train delays, dirty coaches, staff misbehaviour, overcharging, food quality, ticket refunds, and other railway service issues.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Call 139 or visit railmadad.indianrailways.gov.in</li>
+            <li>Select complaint category</li>
+            <li>Enter PNR / Train number and journey details</li>
+            <li>Describe the issue clearly</li>
+            <li>Track resolution on the same portal</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-toll">📞 139</span>
+          <span class="badge badge-online">🌐 + App</span>
+        </div>
+        <a class="card-link" href="https://railmadad.indianrailways.gov.in" target="_blank" rel="noopener noreferrer">Visit RailMadad →</a>
+      </div>
+
+      <!-- SEBI / Financial -->
+      <div class="portal-card">
+        <div class="card-top">
+          <div class="card-icon ic-green">📈</div>
+          <div>
+            <div class="card-title">SCORES – SEBI Investor Grievances</div>
+            <div class="card-subtitle">Securities & Exchange Board of India</div>
+          </div>
+        </div>
+        <p class="card-desc">Complain about stock brokers, mutual funds, depository participants, listed companies, and any SEBI-regulated entity that has cheated or caused financial loss.</p>
+        <div class="card-steps">
+          <h4>How to File</h4>
+          <ol>
+            <li>Visit scores.sebi.gov.in</li>
+            <li>Register as an Investor</li>
+            <li>Ensure you first complained to the entity directly</li>
+            <li>Select entity type and enter details</li>
+            <li>Submit with documentary proof</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-online">🌐 Online</span>
+          <span class="badge badge-urgent">30-day Resolution</span>
+        </div>
+        <a class="card-link" href="https://scores.sebi.gov.in" target="_blank" rel="noopener noreferrer">Visit SCORES →</a>
+      </div>
+
+      <!-- Legal Services Authority -->
+      <div class="portal-card">
+        <div class="card-top">
+          <div class="card-icon ic-orange">📚</div>
+          <div>
+            <div class="card-title">NALSA – Free Legal Aid</div>
+            <div class="card-subtitle">National Legal Services Authority</div>
+          </div>
+        </div>
+        <p class="card-desc">Get free legal representation if you belong to SC/ST, women, children, disabled, victims of trafficking, industrial workers earning less than ₹3 lakh/year, or disaster victims.</p>
+        <div class="card-steps">
+          <h4>How to Apply</h4>
+          <ol>
+            <li>Visit nalsa.gov.in or your nearest DLSA</li>
+            <li>Fill the free legal aid application</li>
+            <li>Attach income/category proof</li>
+            <li>A free lawyer will be assigned</li>
+            <li>Lok Adalat option also available for faster settlement</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Completely Free</span>
+          <span class="badge badge-online">🌐 + Offline</span>
+          <span class="badge badge-urgent">Right by Law</span>
+        </div>
+        <a class="card-link" href="https://nalsa.gov.in" target="_blank" rel="noopener noreferrer">Visit NALSA →</a>
+      </div>
+
+      <!-- PM Grievance (PMGSY / PG Portal) -->
+      <div class="portal-card">
+        <div class="card-top">
+          <div class="card-icon ic-yellow">🏠</div>
+          <div>
+            <div class="card-title">PM Public Grievance Portal</div>
+            <div class="card-subtitle">President's / PM's Office Escalation</div>
+          </div>
+        </div>
+        <p class="card-desc">Escalate your unresolved grievance directly to the Prime Minister's Office or President's Secretariat when other departments have failed to respond or resolve.</p>
+        <div class="card-steps">
+          <h4>How to Escalate</h4>
+          <ol>
+            <li>Visit pgportal.gov.in (same as CPGRAMS)</li>
+            <li>Link your earlier CPGRAMS complaint</li>
+            <li>Select "PMO" as the Ministry</li>
+            <li>Describe all prior failed attempts</li>
+            <li>Attach all previous complaint numbers</li>
+          </ol>
+        </div>
+        <div class="card-meta">
+          <span class="badge badge-free">✅ Free</span>
+          <span class="badge badge-online">🌐 Online</span>
+          <span class="badge badge-urgent">Escalation Route</span>
+        </div>
+        <a class="card-link" href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer">Visit PG Portal →</a>
+      </div>
+
+    </div><!-- /portal-grid -->
+  </div>
+</section>
+
+<!-- ═══════════════════════ HOW IT WORKS ═══════════════════════ -->
+<section id="how">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Process</div>
+      <h2>How Grievance Redressal Works</h2>
+      <p>Follow this proven escalation path to resolve your issue at the appropriate level.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <h3>Identify Your Issue</h3>
+        <p>Determine whether it's a consumer dispute, rights violation, government service failure, or corruption. Choose the right portal.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <h3>Gather Evidence</h3>
+        <p>Collect bills, receipts, screenshots, correspondence, dates, and names. Strong documentation speeds up resolution dramatically.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <h3>File on Official Portal</h3>
+        <p>Register and submit your complaint on the appropriate government portal. All portals are free or low-cost and available 24×7.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">4</div>
+        <h3>Track & Follow Up</h3>
+        <p>Use your registration number to track status. If unsatisfied, file an appeal — most systems have a 2-tier appeal mechanism.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">5</div>
+        <h3>Escalate if Needed</h3>
+        <p>Move to the next authority — State Commission → National Commission, or First Appeal → Second Appeal → High Court if required.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ HELPLINES ═══════════════════════ -->
+<section id="helplines" style="background:#fff;">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Emergency &amp; Support Numbers</div>
+      <h2>Important Helpline Numbers</h2>
+      <p>Free government helplines available to every Indian citizen — save these numbers.</p>
+    </div>
+    <div class="helpline-grid">
+      <div class="helpline-card">
+        <div class="helpline-icon ic-blue">🛒</div>
+        <div class="helpline-info">
+          <h4>National Consumer Helpline</h4>
+          <div class="num">1915</div>
+          <p>Consumer complaints, product/service issues</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon ic-teal">💻</div>
+        <div class="helpline-info">
+          <h4>Cyber Financial Fraud</h4>
+          <div class="num">1930</div>
+          <p>Online fraud, UPI scams — call immediately</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon ic-blue">🚂</div>
+        <div class="helpline-info">
+          <h4>Railway Complaint (RailMadad)</h4>
+          <div class="num">139</div>
+          <p>Train complaints, enquiry, emergencies</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon ic-red">👮</div>
+        <div class="helpline-info">
+          <h4>Police Emergency</h4>
+          <div class="num">100</div>
+          <p>Crime, emergencies, law & order</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon ic-pink">👩</div>
+        <div class="helpline-info">
+          <h4>Women in Distress</h4>
+          <div class="num">181</div>
+          <p>Domestic violence, sexual harassment</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon ic-orange">🧒</div>
+        <div class="helpline-info">
+          <h4>Child Helpline (CHILDLINE)</h4>
+          <div class="num">1098</div>
+          <p>Child abuse, trafficking, child rights</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon ic-green">🏥</div>
+        <div class="helpline-info">
+          <h4>Medical Emergency / Ambulance</h4>
+          <div class="num">108</div>
+          <p>Medical emergencies and ambulance</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon ic-purple">📞</div>
+        <div class="helpline-info">
+          <h4>NHRC Toll-Free (Human Rights)</h4>
+          <div class="num">14433</div>
+          <p>Human rights violations, NHRC facilitation</p>
+        </div>
+      </div>
+      <div class="helpline-card">
+        <div class="helpline-icon" style="background:#e3f2fd;">⚡</div>
+        <div class="helpline-info">
+          <h4>The Samaritan WhatsApp</h4>
+          <div class="num" style="color:var(--green);">+91 70066 80923</div>
+          <p>Free guidance on which portal to use</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ FAQ ═══════════════════════ -->
+<section id="faq">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Common Questions</div>
+      <h2>Frequently Asked Questions</h2>
+      <p>Clear answers to the most common questions about filing grievances.</p>
+    </div>
+    <div class="faq-list">
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          What is RTI and who can file it?
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a">The Right to Information Act, 2005 gives every Indian citizen the right to request information from any Central or State Government public authority. You can file an RTI online at rtionline.gov.in for Central Government departments. The fee is ₹10 (BPL citizens are exempt). The Public Information Officer must reply within 30 days, or 48 hours for life-and-liberty matters.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          What's the difference between NCH and e-Daakhil for consumer complaints?
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a">NCH (National Consumer Helpline) at consumerhelpline.gov.in is for informal mediation — it connects you with the company and tries to resolve the issue. e-Jagriti at e-jagriti.gov.in (which replaced e-Daakhil in January 2025) is for formally filing a legal case in a Consumer Commission (Court). Use NCH first; if unresolved, escalate to e-Jagriti for a legally binding order including compensation.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          What complaints cannot be filed with NHRC?
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a">NHRC does not entertain: (1) complaints more than 1 year old from the date of violation (unless exceptional circumstances), (2) personal disputes between private individuals, (3) matters that are already before another commission or court, and (4) anonymous complaints. NHRC deals with violations by the State or its agents (police, army, government officials).</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          My CPGRAMS complaint was closed without resolution. What do I do?
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a">If CPGRAMS closed your complaint unsatisfactorily, rate it "Poor" to activate the Appeal option. File an appeal with your Registration Number. If that also fails, you can approach the Directorate of Public Grievances (DPG) at Cabinet Secretariat for DPG-covered ministries. As a last resort, file an RTI to ask why your grievance was not resolved.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          I was cheated online (UPI fraud). What should I do immediately?
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a">Immediately call 1930 (Cyber Crime Financial Fraud Helpline). Time is critical — early reporting can freeze the fraudster's account before the money is transferred further. Also file a complaint at cybercrime.gov.in. Simultaneously, report to your bank's 24×7 helpline and block the compromised account/card.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          Can I get free legal help in India?
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a">Yes. Under the Legal Services Authorities Act, 1987, free legal aid is a constitutional right for: SC/ST members, women and children, persons with disabilities, industrial workers, victims of trafficking, those in custody, and citizens with annual income below ₹3 lakh. Contact your District Legal Services Authority (DLSA) or visit nalsa.gov.in to apply.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFAQ(this)">
+          How do I complain against a corrupt government officer?
+          <span class="faq-chevron">▼</span>
+        </button>
+        <div class="faq-a">For Central Government officials (MPs, Ministers, Group A officers), file a complaint at lokpalonline.gov.in (Lokpal of India). For state officials, approach the State Lokayukta. You must provide your identity (anonymous complaints are rejected) and concrete evidence of corruption. You can also file an RTI to expose misuse of public funds.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════ CONTACT ═══════════════════════ -->
+<section id="contact">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">Get Personal Help</div>
+      <h2>Not Sure Where to Start?</h2>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-text">
+        <h2>We'll Guide You to the Right Portal</h2>
+        <p>Confused about which portal to use? WhatsApp us and we will help you identify the correct grievance mechanism, draft your complaint, and guide you step by step — completely free of charge.</p>
+        <div class="contact-channels">
+          <a class="channel" href="https://wa.me/917006680923" target="_blank" rel="noopener noreferrer">
+            <div class="channel-ico" style="background:#e7faf1;">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </div>
+            <div class="channel-info">
+              <h4>WhatsApp — Instant Chat</h4>
+              <p>+91 70066 80923 · Available for queries</p>
+            </div>
+          </a>
+          <a class="channel" href="tel:+917006680923">
+            <div class="channel-ico" style="background:#e8f0fe;">📞</div>
+            <div class="channel-info">
+              <h4>Call Us</h4>
+              <p>+91 70066 80923 · For detailed consultation</p>
+            </div>
+          </a>
+        </div>
+        <p style="font-size:.78rem; color:var(--muted); margin-top:1rem;">The Samaritan: free guidance first. Optional paralegal fees only if you request drafting/filing. Not a law firm — for court representation, contact DLSA or a licensed advocate.</p>
+      </div>
+      <div class="wa-card">
+        <div class="wa-circle">
+          <svg width="40" height="40" viewBox="0 0 24 24" fill="#25d366"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </div>
+        <h3>Chat with The Samaritan</h3>
+        <p>Describe your problem and we'll tell you exactly which portal to use, what documents you need, and how to write your complaint effectively.</p>
+        <div class="phone-num">+91 70066 80923</div>
+        <a class="wa-big-btn" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help%20with%20a%20grievance." target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Start WhatsApp Chat Now
+        </a>
+        <p class="wa-note">Free guidance · No charges · Confidential</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Disclaimer -->
+<div class="disclaimer-bar">
+  <strong>Disclaimer:</strong> The Samaritan is a public-interest grievance navigation and paralegal support initiative. We are <strong>not a law firm</strong> and do not provide advocate-on-record services unless separately arranged through licensed counsel. Initial consultation is free; optional support fees are disclosed before any paid work. Government portal links are official; filing fees go to authorities. For free legal aid, contact <a href="https://nalsa.gov.in" target="_blank" rel="noopener" style="color:#b71c1c;">NALSA/DLSA</a>.
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="brand-name">🤝 The Samaritan</div>
+      <p>DnD — Do Not Disturb the Aam Junta. India's grievance compass: deep research, policy resilience, official portals, and Samaritan support with NGO spirit.</p>
+      <br/>
+      <a href="#about" style="color:var(--gold); font-weight:600; text-decoration:none; font-size:.84rem;">Read our story →</a>
+      <br/>
+      <a href="https://wa.me/917006680923" target="_blank" style="color:var(--green); font-weight:700; text-decoration:none;">📱 +91 70066 80923</a>
+    </div>
+    <div>
+      <h4>Key Portals</h4>
+      <ul>
+        <li><a href="https://rtionline.gov.in" target="_blank" rel="noopener noreferrer">RTI Online</a></li>
+        <li><a href="https://consumerhelpline.gov.in" target="_blank" rel="noopener noreferrer">Consumer Helpline</a></li>
+        <li><a href="https://e-jagriti.gov.in" target="_blank" rel="noopener noreferrer">e-Jagriti (Consumer Court)</a></li>
+        <li><a href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer">CPGRAMS</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More Portals</h4>
+      <ul>
+        <li><a href="https://nhrc.nic.in" target="_blank" rel="noopener noreferrer">NHRC</a></li>
+        <li><a href="https://lokpalonline.gov.in" target="_blank" rel="noopener noreferrer">Lokpal</a></li>
+        <li><a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer">Cyber Crime</a></li>
+        <li><a href="https://scores.sebi.gov.in" target="_blank" rel="noopener noreferrer">SEBI SCORES</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>More Resources</h4>
+      <ul>
+        <li><a href="https://nalsa.gov.in" target="_blank" rel="noopener noreferrer">NALSA (Free Legal Aid)</a></li>
+        <li><a href="https://samadhan.labour.gov.in" target="_blank" rel="noopener noreferrer">Labour Samadhan</a></li>
+        <li><a href="https://railmadad.indianrailways.gov.in" target="_blank" rel="noopener noreferrer">RailMadad</a></li>
+        <li><a href="https://pgportal.gov.in" target="_blank" rel="noopener noreferrer">PM Grievance</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 The Samaritan · +91 70066 80923</span>
+    <span>Goodwill-first · Built for every Indian with a grievance</span>
+  </div>
+</footer>
+
+<!-- Back to Top Button -->
+<button id="back-to-top" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">▲</button>
+
+<!-- Floating WhatsApp Button -->
+<!-- Mobile bottom bar -->
+<nav class="mobile-bottom-bar" aria-label="Quick contact">
+  <a class="mbb-help" href="#finder">🧭 Find path</a>
+  <a class="mbb-call" href="tel:+917006680923">📞 Call</a>
+  <a class="mbb-wa" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help." target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<a class="float-wa" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help." target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script>
+  const WA = '917006680923';
+  const waLink = (msg) => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
+
+  function toggleFAQ(btn) {
+    const item = btn.parentElement;
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  /* ── Dual CTAs on every portal card ── */
+  document.querySelectorAll('.portal-card').forEach(card => {
+    const link = card.querySelector('.card-link');
+    if (!link || card.querySelector('.card-actions')) return;
+    const title = card.querySelector('.card-title')?.textContent?.trim() || 'my grievance';
+    const wrap = document.createElement('div');
+    wrap.className = 'card-actions';
+    link.parentNode.insertBefore(wrap, link);
+    wrap.appendChild(link);
+    const help = document.createElement('a');
+    help.className = 'card-link-help';
+    help.href = waLink(`Hello The Samaritan — I need help with: ${title}`);
+    help.target = '_blank';
+    help.rel = 'noopener';
+    help.textContent = '💬 Get Samaritan help';
+    wrap.appendChild(help);
+  });
+
+  /* ── Issue finder ── */
+  const ISSUES = {
+    consumer: {
+      title: 'Consumer dispute (product / service)',
+      text: 'Start with National Consumer Helpline (1915 / consumerhelpline.gov.in). If unresolved, escalate to e-Jagriti for a formal commission case.',
+      portal: '#portal-nch',
+      portalLabel: 'Go to NCH card',
+      wa: 'Hello The Samaritan — I have a consumer/product/service complaint and need guidance.'
+    },
+    court: {
+      title: 'Formal consumer court case',
+      text: 'Use e-Jagriti (replaced e-Daakhil, Jan 2025) for District / State / National Consumer Commission e-filing.',
+      portal: '#portal-jagriti',
+      portalLabel: 'Go to e-Jagriti card',
+      wa: 'Hello The Samaritan — I need help filing on e-Jagriti (consumer court).'
+    },
+    govt: {
+      title: 'Government department not acting',
+      text: 'File on CPGRAMS (pgportal.gov.in). Track with Registration ID; appeal if closed unsatisfactorily.',
+      portal: '#portal-cpgrams',
+      portalLabel: 'Go to CPGRAMS card',
+      wa: 'Hello The Samaritan — my government grievance was not resolved; need CPGRAMS help.'
+    },
+    rti: {
+      title: 'Right to Information (RTI)',
+      text: 'Central ministries: rtionline.gov.in (₹10 fee). State bodies need State RTI portal — not rtionline.',
+      portal: '#portal-rti',
+      portalLabel: 'Go to RTI card',
+      wa: 'Hello The Samaritan — I need help drafting/filing an RTI.'
+    },
+    rights: {
+      title: 'Human rights violation',
+      text: 'NHRC online complaint via nhrc.nic.in / HRCNet. Toll-free facilitation: 14433.',
+      portal: '#portal-nhrc',
+      portalLabel: 'Go to NHRC card',
+      wa: 'Hello The Samaritan — I need help with an NHRC human rights complaint.'
+    },
+    corruption: {
+      title: 'Corruption by public servant',
+      text: 'Central officials: Lokpal (lokpalonline.gov.in). Must be identified; anonymous complaints rejected.',
+      portal: '#portal-lokpal',
+      portalLabel: 'Scroll to Lokpal card',
+      wa: 'Hello The Samaritan — I need guidance on a corruption complaint (Lokpal).'
+    },
+    cyber: {
+      title: 'Cyber fraud / online scam',
+      text: 'Call 1930 immediately for financial fraud. Also report at cybercrime.gov.in and preserve bank screenshots.',
+      portal: '#portal-cyber',
+      portalLabel: 'Scroll to Cyber Crime card',
+      wa: 'Hello The Samaritan — I was a victim of cyber/financial fraud and need urgent steps.'
+    },
+    labour: {
+      title: 'Workplace / wages / EPF',
+      text: 'Labour Samadhan: samadhan.labour.gov.in for wage theft, termination, EPF/ESIC issues.',
+      portal: '#portal-labour',
+      portalLabel: 'Scroll to Labour card',
+      wa: 'Hello The Samaritan — I have a labour/wages/employment grievance.'
+    }
+  };
+
+  const finderResult = document.getElementById('finder-result');
+  document.querySelectorAll('.finder-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const key = btn.dataset.issue;
+      const d = ISSUES[key];
+      if (!d) return;
+      document.querySelectorAll('.finder-btn').forEach(b => b.style.borderColor = '');
+      btn.style.borderColor = 'var(--sky)';
+      const portalEl = document.querySelector(d.portal);
+      const portalHref = portalEl ? d.portal : '#portals';
+      finderResult.innerHTML = `
+        <h3>${d.title}</h3>
+        <p>${d.text}</p>
+        <div class="finder-result-actions">
+          <a class="btn-primary" href="${portalHref}" style="padding:.6rem 1.2rem;font-size:.88rem;">${d.portalLabel}</a>
+          <a class="card-link-help" href="${waLink(d.wa)}" target="_blank" rel="noopener">💬 WhatsApp The Samaritan</a>
+        </div>`;
+      finderResult.classList.add('show');
+      finderResult.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+  });
+
+  /* ── Portal search ── */
+  const searchInput = document.getElementById('portal-search');
+  if (searchInput) {
+    searchInput.addEventListener('input', () => {
+      const q = searchInput.value.toLowerCase().trim();
+      document.querySelectorAll('.portal-card').forEach(card => {
+        const text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+        card.classList.toggle('hidden', q.length > 0 && !text.includes(q));
+      });
+    });
+  }
+
+  /* ── Mobile menu ── */
+  const drawer = document.getElementById('mobile-drawer');
+  const menuToggle = document.getElementById('menu-toggle');
+  function closeMenu() {
+    document.body.classList.remove('menu-open');
+    drawer?.classList.remove('open');
+    drawer?.setAttribute('aria-hidden', 'true');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+  }
+  function openMenu() {
+    document.body.classList.add('menu-open');
+    drawer?.classList.add('open');
+    drawer?.setAttribute('aria-hidden', 'false');
+    menuToggle?.setAttribute('aria-expanded', 'true');
+  }
+  menuToggle?.addEventListener('click', () => {
+    drawer?.classList.contains('open') ? closeMenu() : openMenu();
+  });
+  drawer?.addEventListener('click', e => { if (e.target === drawer) closeMenu(); });
+
+  /* ── Active nav + back to top ── */
+  const allNavAnchors = document.querySelectorAll('.nav-links a[href^="#"], .drawer-links a[href^="#"]');
+  const sectionIds = [...new Set([...allNavAnchors].map(a => a.getAttribute('href')).filter(h => h && h.length > 1))];
+  const sections = sectionIds.map(id => document.querySelector(id)).filter(Boolean);
+
+  const btt = document.getElementById('back-to-top');
+  function setActiveNav() {
+    const scrollY = window.scrollY + 100;
+    let current = sections[0];
+    sections.forEach(sec => { if (sec && scrollY >= sec.offsetTop) current = sec; });
+    if (!current) return;
+    allNavAnchors.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  function handleScroll() {
+    setActiveNav();
+    btt?.classList.toggle('visible', window.scrollY > 400);
+  }
+  window.addEventListener('scroll', handleScroll, { passive: true });
+  handleScroll();
+
+  /* ── Smooth scroll + close mobile menu ── */
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const href = a.getAttribute('href');
+      if (!href || href === '#') return;
+      const target = document.querySelector(href);
+      if (!target) return;
+      e.preventDefault();
+      closeMenu();
+      const navH = document.getElementById('main-nav')?.offsetHeight || 64;
+      const top = target.getBoundingClientRect().top + window.scrollY - navH - 12;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+
+</script>
+
+</body>
+</html>
