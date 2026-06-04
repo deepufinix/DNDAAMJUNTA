@@ -6,17 +6,21 @@ Public-interest grievance navigation for India — RTI, CPGRAMS, e-Jagriti, NHRC
 
 ## GitHub Pages (free hosting)
 
-1. Create a new repository on GitHub (e.g. `the-samaritan` or `dnd-samaritan`).
-2. Push this folder:
+Repository: **[github.com/soumyadeepdas/DNDAAMJUNTA](https://github.com/soumyadeepdas/DNDAAMJUNTA)**
+
+1. Push from your Mac Terminal (GitHub login required once):
    ```bash
    cd "/Users/soumyadeepdas/Documents/DND SAMARITAN "
-   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   git remote set-url origin https://github.com/soumyadeepdas/DNDAAMJUNTA.git
    git push -u origin main
    ```
-3. On GitHub: **Settings → Pages → Build and deployment**
+   If your GitHub username is not `soumyadeepdas`, replace it in the URL above.
+
+2. On GitHub: **Settings → Pages → Build and deployment**
    - Source: **Deploy from a branch**
    - Branch: **main** / folder **/** (root)
-4. Your site will be live at `https://YOUR_USERNAME.github.io/YOUR_REPO/`
+
+3. Site URL: `https://soumyadeepdas.github.io/DNDAAMJUNTA/`
 
 ### Custom domain (after you register)
 
