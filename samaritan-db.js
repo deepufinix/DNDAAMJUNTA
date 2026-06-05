@@ -1,5 +1,5 @@
 /**
- * Supabase credentials for Policy Voice (loaded by index.html).
+ * Supabase credentials for Policy Voice (loaded by policy-voice.html).
  * Edit this file after setup — see POLICY-VOICE-SETUP.md.
  */
 window.SAMARITAN_DB = {

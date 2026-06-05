@@ -13,6 +13,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://deepufinix.github.io/DNDAAMJUNTA/" />
   <link rel="canonical" href="https://deepufinix.github.io/DNDAAMJUNTA/" />
+  <script>if (location.hash === '#policy-voice') location.replace('policy-voice.html');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <style>
@@ -896,200 +897,36 @@
     .about-cta-wa { background: var(--green); color: #fff; }
     .about-cta-light { background: #fff; color: var(--navy); }
 
-    /* ── POLICY VOICE ── */
-    #policy-voice { background: #fff; }
-    .policy-layout {
-      display: grid;
-      grid-template-columns: 1fr 1.1fr;
-      gap: 2rem;
-      align-items: start;
-      max-width: 1000px;
-      margin: 0 auto;
-    }
-    @media (max-width: 768px) {
-      .policy-layout { grid-template-columns: 1fr; }
-    }
-    .policy-intro {
-      padding: 1.5rem;
-      background: linear-gradient(145deg, #f0f6ff, #fff);
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-    }
-    .policy-intro h3 { font-size: 1.1rem; color: var(--navy); margin-bottom: .75rem; }
-    .policy-intro p { font-size: .88rem; color: var(--muted); line-height: 1.7; margin-bottom: .75rem; }
-    .policy-intro ul { font-size: .84rem; color: var(--text); padding-left: 1.2rem; line-height: 1.65; }
-
-    .policy-form {
-      background: var(--light);
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.5rem 1.35rem;
-      box-shadow: var(--shadow);
-    }
-    .policy-form label {
-      display: block;
-      font-size: .78rem;
-      font-weight: 700;
-      color: var(--navy);
-      text-transform: uppercase;
-      letter-spacing: .05em;
-      margin-bottom: .35rem;
-      margin-top: 1rem;
-    }
-    .policy-form label:first-of-type { margin-top: 0; }
-    .policy-form label .req { color: #c0392b; }
-    .policy-form input,
-    .policy-form select,
-    .policy-form textarea {
-      width: 100%;
-      padding: .75rem .9rem;
-      border: 1.5px solid var(--border);
-      border-radius: 10px;
-      font-family: inherit;
-      font-size: .95rem;
-      background: #fff;
-    }
-    .policy-form textarea { min-height: 100px; resize: vertical; }
-    .policy-form input:focus,
-    .policy-form select:focus,
-    .policy-form textarea:focus {
-      outline: none;
-      border-color: var(--sky);
-      box-shadow: 0 0 0 3px rgba(46,134,222,.12);
-    }
-    .policy-form .field-hint { font-size: .72rem; color: var(--muted); margin-top: .25rem; font-weight: 400; text-transform: none; letter-spacing: 0; }
-    .policy-row { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
-    @media (max-width: 480px) { .policy-row { grid-template-columns: 1fr; } }
-    .policy-consent {
-      display: flex;
-      align-items: flex-start;
-      gap: .6rem;
-      margin-top: 1.1rem;
-      font-size: .8rem;
-      color: var(--muted);
-      line-height: 1.5;
-    }
-    .policy-consent input { width: auto; margin-top: .2rem; flex-shrink: 0; }
-    .policy-submit {
-      width: 100%;
-      margin-top: 1.25rem;
-      padding: .9rem;
-      background: linear-gradient(135deg, var(--navy), var(--blue));
-      color: #fff;
-      border: none;
-      border-radius: 50px;
-      font-size: 1rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: opacity .2s, transform .2s;
-    }
-    .policy-submit:hover:not(:disabled) { opacity: .92; transform: translateY(-1px); }
-    .policy-submit:disabled { opacity: .55; cursor: not-allowed; }
-    .policy-status {
-      margin-top: 1rem;
-      padding: .85rem 1rem;
-      border-radius: 10px;
-      font-size: .88rem;
-      display: none;
-    }
-    .policy-status.show { display: block; }
-    .policy-status.ok { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
-    .policy-status.err { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
-    .policy-status.warn { background: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
-    .policy-db-banner {
-      max-width: 1000px;
-      margin: 0 auto 1.5rem;
-      padding: .9rem 1.1rem;
-      background: #fff8e1;
-      border: 1px solid var(--gold);
-      border-radius: var(--radius);
-      font-size: .82rem;
-      color: #5d4037;
-      display: none;
-    }
-    .policy-db-banner.show { display: block; }
-
-    .policy-highlight-box {
-      max-width: 1000px;
-      margin: 0 auto 2rem;
-      padding: 1.35rem 1.5rem;
-      background: linear-gradient(135deg, #fff8e6, #fff);
-      border: 1.5px solid var(--gold);
-      border-radius: var(--radius);
-      font-size: .9rem;
-      color: #4a3f2a;
-      line-height: 1.75;
-    }
-    .policy-highlight-box strong { color: var(--navy); }
-
-    #policy-highlights {
-      max-width: 1000px;
-      margin: 0 auto 2.5rem;
-    }
-    #policy-highlights h3 {
-      font-size: 1.05rem;
-      color: var(--navy);
-      margin-bottom: .35rem;
+    /* ── POLICY VOICE CTA (full page: policy-voice.html) ── */
+    .policy-cta-strip { background: linear-gradient(135deg, #fff8e6, #fff); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .policy-cta-inner {
       display: flex;
       align-items: center;
-      gap: .5rem;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: left;
     }
-    #policy-highlights .ph-sub {
-      font-size: .82rem;
-      color: var(--muted);
-      margin-bottom: 1.1rem;
-    }
-    .highlights-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1rem;
-    }
-    .highlight-card {
-      background: #fff;
-      border: 1.5px solid var(--border);
-      border-left: 4px solid var(--saffron);
-      border-radius: var(--radius);
-      padding: 1.15rem 1.2rem;
-      box-shadow: var(--shadow);
-    }
-    .highlight-card .hc-area {
-      font-size: .72rem;
+    .policy-cta-inner h2 { font-size: clamp(1.3rem, 4vw, 1.75rem); font-weight: 800; color: var(--navy); margin: .5rem 0; }
+    .policy-cta-inner p { font-size: .9rem; color: var(--muted); line-height: 1.65; max-width: 520px; }
+    .policy-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: .85rem 1.6rem;
+      background: linear-gradient(135deg, var(--navy), var(--blue));
+      color: #fff;
+      border-radius: 50px;
       font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-      color: var(--sky);
-      margin-bottom: .4rem;
+      font-size: .95rem;
+      text-decoration: none;
+      white-space: nowrap;
+      min-height: 48px;
+      transition: opacity .2s, transform .2s;
     }
-    .highlight-card .hc-change {
-      font-size: .92rem;
-      font-weight: 600;
-      color: var(--navy);
-      line-height: 1.45;
-      margin-bottom: .5rem;
-    }
-    .highlight-card .hc-reason {
-      font-size: .8rem;
-      color: var(--muted);
-      line-height: 1.55;
-      display: -webkit-box;
-      -webkit-line-clamp: 4;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-    .highlight-card .hc-meta {
-      font-size: .7rem;
-      color: #888;
-      margin-top: .6rem;
-    }
-    .highlights-empty, .highlights-loading {
-      text-align: center;
-      padding: 1.5rem;
-      font-size: .88rem;
-      color: var(--muted);
-      background: var(--light);
-      border-radius: var(--radius);
-      border: 1px dashed var(--border);
-    }
+    .policy-cta-btn:hover { opacity: .92; transform: translateY(-1px); }
 
     /* ── PRICING ── */
     #pricing { background: var(--navy); color: #fff; }
@@ -1272,26 +1109,32 @@
       z-index: 9997;
       background: #fff;
       border-top: 1px solid var(--border);
-      padding: .45rem .65rem calc(.45rem + env(safe-area-inset-bottom));
+      padding: .4rem .6rem calc(.4rem + env(safe-area-inset-bottom));
       box-shadow: 0 -4px 20px rgba(0,0,0,.08);
-      gap: .4rem;
-      grid-template-columns: 1fr 1fr 1.15fr;
+      gap: .35rem;
+      flex-direction: row;
+      align-items: stretch;
+      height: auto;
+      max-height: 64px;
     }
     .mobile-bottom-bar a {
       flex: 1;
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: .4rem;
-      padding: .75rem .5rem;
-      border-radius: 12px;
-      font-size: .8rem;
+      gap: .3rem;
+      padding: .6rem .35rem;
+      border-radius: 10px;
+      font-size: .74rem;
       font-weight: 700;
       text-decoration: none;
-      min-height: 48px;
+      min-height: 44px;
+      max-height: 52px;
+      line-height: 1.2;
+      text-align: center;
     }
     .mbb-wa { background: var(--green); color: #fff; }
-    .mbb-call { background: var(--navy); color: #fff; }
+    .mbb-policy { background: var(--navy); color: #fff; }
     .mbb-help { background: var(--light); color: var(--navy); border: 1.5px solid var(--border); }
 
     .portal-search {
@@ -1330,8 +1173,10 @@
       .logo-icon { width: 40px; height: 40px; font-size: 1.2rem; }
       .logo-text .brand { font-size: 1.05rem; }
       .logo-text .tagline { font-size: .65rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 52vw; }
-      .mobile-bottom-bar { display: grid; }
-      body { padding-bottom: calc(68px + env(safe-area-inset-bottom)); }
+      .mobile-bottom-bar { display: flex; }
+      body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+      .policy-cta-inner { flex-direction: column; align-items: stretch; text-align: center; }
+      .policy-cta-btn { width: 100%; }
       #back-to-top { bottom: calc(5.25rem + env(safe-area-inset-bottom)); right: 1rem; }
       .float-wa { display: none; }
       .hero { padding: 2.75rem 1rem 2.5rem; }
@@ -1358,8 +1203,6 @@
       .about-quote { padding: 1.15rem 1.2rem; margin: 1.5rem auto 2rem; }
       .about-cta-row { flex-direction: column; align-items: stretch; }
       .about-cta-row a { text-align: center; min-height: 48px; display: flex; align-items: center; justify-content: center; }
-      .policy-form { padding: 1.15rem 1rem; }
-      .policy-highlight-box { padding: 1.15rem 1rem; }
       .contact-text h2 { font-size: 1.55rem; }
       .wa-card { padding: 1.5rem 1.15rem; }
       .disclaimer-bar { padding: 1rem; font-size: .78rem; }
@@ -1381,7 +1224,6 @@
     }
     @media (max-width: 360px) {
       .finder-grid { grid-template-columns: 1fr; }
-      .mobile-bottom-bar { grid-template-columns: 1fr 1fr 1fr; }
       .mobile-bottom-bar a { font-size: .68rem; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -1411,7 +1253,7 @@
     <ul class="drawer-links">
       <li><a href="#finder">Find My Path</a></li>
       <li><a href="#about">About Us</a></li>
-      <li><a href="#policy-voice">Policy Voice</a></li>
+      <li><a href="policy-voice.html">Policy Voice</a></li>
       <li><a href="#portals">Portals</a></li>
       <li><a href="#pricing">Support &amp; Fees</a></li>
       <li><a href="#how">How It Works</a></li>
@@ -1436,7 +1278,7 @@
     <ul class="nav-links">
       <li><a href="#finder">Find Path</a></li>
       <li><a href="#about">About Us</a></li>
-      <li><a href="#policy-voice">Policy Voice</a></li>
+      <li><a href="policy-voice.html">Policy Voice</a></li>
       <li><a href="#portals">Portals</a></li>
       <li><a href="#pricing">Fees</a></li>
       <li><a href="#how">Process</a></li>
@@ -1587,106 +1429,22 @@
       </p>
       <div class="about-cta-row">
         <a class="about-cta-wa" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%20(DnD)%20%E2%80%94%20I%20read%20About%20Us%20and%20want%20to%20speak%20with%20conviction." target="_blank" rel="noopener">Speak with us on WhatsApp</a>
-        <a class="about-cta-light" href="#policy-voice">Suggest a policy change →</a>
+        <a class="about-cta-light" href="policy-voice.html">Suggest a policy change →</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ═══════════════════════ POLICY VOICE (DATABASE) ═══════════════════════ -->
-<section id="policy-voice">
+<!-- ═══════════════════════ POLICY VOICE CTA ═══════════════════════ -->
+<section id="policy-voice-cta" class="policy-cta-strip">
   <div class="container">
-    <div class="section-header">
-      <div class="section-tag">Aam Junta → Policymakers</div>
-      <h2>Policy Voice — What Should Change?</h2>
-      <p>Propose a change to law, rules, or government practice. Submissions are stored in our secure database. <strong>Selected proposals are highlighted on this website</strong> so ministries and government agencies can take note — with facts, reasons, and the change citizens are asking for.</p>
-    </div>
-
-    <div class="policy-highlight-box">
-      <strong>For citizens:</strong> Your submission is reviewed by The Samaritan. Not every entry is published — only those that are clear, evidence-based, and suitable for public policy dialogue.<br/>
-      <strong>For government agencies:</strong> The section below lists <em>highlighted</em> proposals referred from the aam junta. These are curated signals of systemic gaps — not personal disputes — intended to inform rule-making and implementation.
-    </div>
-
-    <div id="policy-highlights" aria-live="polite">
-      <h3>🏛️ Highlighted for Government Attention</h3>
-      <p class="ph-sub">Selected policy changes referred by citizens — published here for ministries and policymakers.</p>
-      <div id="policy-highlights-list" class="highlights-loading">Loading highlighted proposals…</div>
-    </div>
-
-    <div class="policy-db-banner" id="policy-db-banner" role="alert">
-      Form database not connected yet. Add your free Supabase keys to <code>samaritan-db.js</code> (5-minute setup — see <code>POLICY-VOICE-SETUP.md</code>). Until then, send proposals via <a href="https://wa.me/917006680923?text=Policy%20Voice%20%E2%80%94%20my%20proposed%20policy%20change%3A%20" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
-    </div>
-
-    <div class="policy-layout">
-      <div class="policy-intro">
-        <h3>How it works</h3>
-        <p>DnD exists because systems change when citizens name what is broken and what should replace it. Your proposal is saved to our database (Supabase — free, secure). <strong>By default it is not public.</strong></p>
-        <ul>
-          <li><strong>Proposed change</strong> — which Act, rule, circular, or practice should change</li>
-          <li><strong>Reason why</strong> — facts, harm, or gaps in current law</li>
-          <li><strong>Highlighting</strong> — if selected by The Samaritan, your proposal appears in <em>Highlighted for Government Attention</em> above for agencies to review</li>
-          <li>Optional contact — only if you want follow-up</li>
-        </ul>
-        <p style="margin-top:1rem;font-size:.82rem;">We are pro-government: referred highlights are meant to help policymakers hear the aam junta — not to attack individuals.</p>
+    <div class="policy-cta-inner">
+      <div>
+        <div class="section-tag">Aam Junta → Policymakers</div>
+        <h2>Policy Voice — What Should Change?</h2>
+        <p>Propose a change to law, rules, or government practice. Submissions go to our secure database. Selected proposals are <strong>highlighted for government agencies</strong> on the Policy Voice page.</p>
       </div>
-
-      <form class="policy-form" id="policy-form" novalidate>
-        <label for="policy_area">Policy area <span class="req">*</span></label>
-        <select id="policy_area" name="policy_area" required>
-          <option value="">Select area…</option>
-          <option value="RTI & Transparency">RTI &amp; Transparency</option>
-          <option value="Consumer Protection">Consumer Protection</option>
-          <option value="Labour & Employment">Labour &amp; Employment</option>
-          <option value="Health & Medical">Health &amp; Medical</option>
-          <option value="Education">Education</option>
-          <option value="Environment">Environment</option>
-          <option value="Governance & CPGRAMS">Governance &amp; CPGRAMS</option>
-          <option value="Human Rights">Human Rights</option>
-          <option value="Anti-Corruption">Anti-Corruption</option>
-          <option value="Digital / Cyber">Digital / Cyber</option>
-          <option value="Tax & Finance">Tax &amp; Finance</option>
-          <option value="Other">Other</option>
-        </select>
-
-        <label for="proposed_change">Proposed or desired change <span class="req">*</span>
-          <span class="field-hint">Be specific: which Act, rule, circular, or practice?</span>
-        </label>
-        <textarea id="proposed_change" name="proposed_change" required minlength="20" maxlength="8000" placeholder="Example: Amend Consumer Protection Rules so e-commerce platforms must confirm refund within 7 days…"></textarea>
-
-        <label for="reason">Reason why this change is needed <span class="req">*</span>
-          <span class="field-hint">Facts, harm, or examples — not abuse of individuals.</span>
-        </label>
-        <textarea id="reason" name="reason" required minlength="20" maxlength="8000" placeholder="Who is affected, what failed, and what justice would look like…"></textarea>
-
-        <div class="policy-row">
-          <div>
-            <label for="submitter_name">Your name <span class="field-hint">(optional)</span></label>
-            <input type="text" id="submitter_name" name="submitter_name" maxlength="120" autocomplete="name" />
-          </div>
-          <div>
-            <label for="state_ut">State / UT <span class="field-hint">(optional)</span></label>
-            <input type="text" id="state_ut" name="state_ut" maxlength="80" placeholder="e.g. West Bengal" />
-          </div>
-        </div>
-        <div class="policy-row">
-          <div>
-            <label for="email">Email <span class="field-hint">(optional)</span></label>
-            <input type="email" id="email" name="email" maxlength="160" autocomplete="email" />
-          </div>
-          <div>
-            <label for="phone">Phone <span class="field-hint">(optional)</span></label>
-            <input type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel" placeholder="+91…" />
-          </div>
-        </div>
-
-        <label class="policy-consent">
-          <input type="checkbox" id="consent" name="consent" required />
-          <span>I agree this proposal may be stored, reviewed, and — if selected — <strong>highlighted on this website</strong> for government agencies. I will not submit defamatory or false content. <span class="req">*</span></span>
-        </label>
-
-        <button type="submit" class="policy-submit" id="policy-submit">Submit to Policy Database</button>
-        <div class="policy-status" id="policy-status" role="status" aria-live="polite"></div>
-      </form>
+      <a class="policy-cta-btn" href="policy-voice.html">🏛️ Open Policy Voice →</a>
     </div>
   </div>
 </section>
@@ -2351,7 +2109,7 @@
       <br/>
       <a href="#about" style="color:var(--gold); font-weight:600; text-decoration:none; font-size:.84rem;">Read our story →</a>
       <br/>
-      <a href="#policy-voice" style="color:var(--gold); font-weight:600; text-decoration:none; font-size:.84rem;">Policy Voice — suggest change →</a>
+      <a href="policy-voice.html" style="color:var(--gold); font-weight:600; text-decoration:none; font-size:.84rem;">Policy Voice — suggest change →</a>
       <br/>
       <a href="https://wa.me/917006680923" target="_blank" style="color:var(--green); font-weight:700; text-decoration:none;">📱 +91 70066 80923</a>
     </div>
@@ -2394,9 +2152,9 @@
 
 <!-- Floating WhatsApp Button -->
 <!-- Mobile bottom bar -->
-<nav class="mobile-bottom-bar" aria-label="Quick contact">
-  <a class="mbb-help" href="#finder">🧭 Find path</a>
-  <a class="mbb-call" href="tel:+917006680923">📞 Call</a>
+<nav class="mobile-bottom-bar" aria-label="Quick navigation">
+  <a class="mbb-help" href="#finder">🧭 Find</a>
+  <a class="mbb-policy" href="policy-voice.html">🏛️ Policy</a>
   <a class="mbb-wa" href="https://wa.me/917006680923?text=Hello%20The%20Samaritan%2C%20I%20need%20help." target="_blank" rel="noopener">WhatsApp</a>
 </nav>
 
@@ -2404,8 +2162,6 @@
   <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
 </a>
 
-<script src="samaritan-db.js"></script>
-<script src="policy-form.js"></script>
 <script>
   const WA = '917006680923';
   const waLink = (msg) => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;

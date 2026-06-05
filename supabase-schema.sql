@@ -1,4 +1,5 @@
 -- The Samaritan — Policy Voice database schema
+-- Form page: policy-voice.html (https://deepufinix.github.io/DNDAAMJUNTA/policy-voice.html)
 -- Run in Supabase: SQL Editor → New query → paste → Run
 
 create table if not exists public.policy_proposals (

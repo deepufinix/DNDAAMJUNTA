@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Policy Voice — The Samaritan | Propose Policy Change India</title>
+  <meta name="description" content="Submit proposed policy changes to The Samaritan. Selected proposals are highlighted for government agencies. DnD — Do Not Disturb the Aam Junta." />
+  <meta name="theme-color" content="#0f2d5e" />
+  <meta property="og:title" content="Policy Voice — The Samaritan" />
+  <meta property="og:description" content="Propose law and policy changes. Highlighted submissions are published for ministries and government agencies." />
+  <meta property="og:url" content="https://deepufinix.github.io/DNDAAMJUNTA/policy-voice.html" />
+  <link rel="canonical" href="https://deepufinix.github.io/DNDAAMJUNTA/policy-voice.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #0f2d5e; --blue: #1a4fa0; --sky: #2e86de; --gold: #e6a817;
+      --saffron: #f37021; --green: #25d366; --light: #f4f7fb; --white: #fff;
+      --text: #1e2a3a; --muted: #5e6e85; --border: #dde4ef; --radius: 14px;
+      --shadow: 0 4px 24px rgba(15,45,94,.10);
+    }
+    html { scroll-behavior: smooth; scroll-padding-top: 72px; scroll-padding-bottom: 88px; -webkit-text-size-adjust: 100%; }
+    body { font-family: 'Inter', sans-serif; background: var(--light); color: var(--text); line-height: 1.65; overflow-x: hidden; max-width: 100vw; }
+    body.menu-open { overflow: hidden; touch-action: none; position: fixed; width: 100%; left: 0; right: 0; }
+    .tricolor-bar { height: 4px; background: linear-gradient(to right, #FF9933 33.33%, #FFF 33.33% 66.66%, #138808 66.66%); }
+    .topbar { background: var(--navy); color: #ccd6f6; font-size: .78rem; display: flex; justify-content: space-between; align-items: center; padding: .45rem 2rem; flex-wrap: wrap; gap: .5rem; }
+    .topbar a { color: var(--gold); text-decoration: none; font-weight: 600; }
+    nav { background: var(--white); border-bottom: 3px solid var(--saffron); position: sticky; top: 0; z-index: 999; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+    .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.5rem; flex-wrap: nowrap; gap: .75rem; }
+    .logo { display: flex; align-items: center; gap: .7rem; text-decoration: none; min-width: 0; flex: 1; }
+    .logo-icon { width: 44px; height: 44px; background: linear-gradient(135deg, var(--navy), var(--sky)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
+    .logo-text .brand { font-size: 1.2rem; font-weight: 800; color: var(--navy); }
+    .logo-text .tagline { font-size: .72rem; color: var(--muted); font-weight: 500; }
+    .nav-links { display: flex; list-style: none; gap: .4rem; flex-wrap: wrap; }
+    .nav-links a { display: block; padding: .5rem 1.1rem; border-radius: 50px; font-size: .85rem; font-weight: 600; color: var(--navy); text-decoration: none; border: 1.5px solid transparent; }
+    .nav-links a:hover, .nav-links a.active { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .wa-btn { display: inline-flex; align-items: center; gap: .45rem; background: var(--green); color: #fff !important; padding: .5rem 1.1rem; border-radius: 50px; font-size: .85rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .nav-actions { display: none; align-items: center; gap: .45rem; flex-shrink: 0; }
+    .nav-wa-compact { display: none; align-items: center; justify-content: center; width: 44px; height: 44px; background: var(--green); color: #fff; border-radius: 10px; text-decoration: none; }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1.5px solid var(--border); border-radius: 10px; background: #fff; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; padding: 0; z-index: 1002; }
+    .menu-toggle span { display: block; width: 20px; height: 2px; background: var(--navy); border-radius: 2px; transition: transform .25s, opacity .25s; }
+    body.menu-open .menu-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    body.menu-open .menu-toggle span:nth-child(2) { opacity: 0; }
+    body.menu-open .menu-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+    .mobile-drawer { display: none; position: fixed; inset: 0; z-index: 1000; background: rgba(15,45,94,.45); opacity: 0; pointer-events: none; transition: opacity .3s; }
+    .mobile-drawer.open { display: block; opacity: 1; pointer-events: auto; }
+    .drawer-panel { position: absolute; top: 0; right: 0; width: min(320px, 88vw); height: 100dvh; background: #fff; padding: 0 1rem 2rem; padding-bottom: calc(2rem + env(safe-area-inset-bottom)); box-shadow: -8px 0 32px rgba(0,0,0,.15); transform: translateX(100%); transition: transform .35s; overflow-y: auto; }
+    .mobile-drawer.open .drawer-panel { transform: translateX(0); }
+    .drawer-header { display: flex; align-items: center; justify-content: space-between; padding: 1rem .25rem 1.25rem; margin-bottom: .5rem; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: #fff; z-index: 1; }
+    .drawer-title { font-size: 1.05rem; font-weight: 800; color: var(--navy); }
+    .drawer-close { width: 44px; height: 44px; border: 1.5px solid var(--border); border-radius: 10px; background: var(--light); color: var(--navy); font-size: 1.2rem; cursor: pointer; }
+    .drawer-links { list-style: none; }
+    .drawer-links li { margin-bottom: .45rem; }
+    .drawer-links a { display: block; padding: .95rem 1rem; border-radius: 12px; font-weight: 600; color: var(--navy); text-decoration: none; font-size: 1rem; border: 1.5px solid var(--border); min-height: 48px; }
+    .drawer-links a:hover, .drawer-links a.active { background: var(--navy); color: #fff; }
+    .drawer-wa { display: flex; margin-top: 1.5rem; justify-content: center; }
+    .page-hero { background: linear-gradient(135deg, var(--navy), #1c5192); color: #fff; padding: 2.5rem 1.5rem 2rem; text-align: center; }
+    .page-hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(1.6rem, 5vw, 2.4rem); margin-bottom: .75rem; }
+    .page-hero h1 span { color: var(--gold); }
+    .page-hero p { max-width: 640px; margin: 0 auto; font-size: .95rem; color: rgba(255,255,255,.85); }
+    .page-hero .back-link { display: inline-block; margin-top: 1.25rem; color: var(--gold); font-weight: 600; text-decoration: none; font-size: .88rem; }
+    main { padding: 2.5rem 1.5rem 3rem; background: #fff; min-height: 50vh; }
+    .container { max-width: 1000px; margin: 0 auto; }
+    .section-header { text-align: center; margin-bottom: 2rem; }
+    .section-tag { display: inline-block; background: #e8f0fe; color: var(--blue); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: .3rem .9rem; border-radius: 50px; margin-bottom: .75rem; }
+    .section-header h2 { font-size: clamp(1.4rem, 4vw, 1.9rem); font-weight: 800; color: var(--navy); margin-bottom: .5rem; }
+    .section-header p { color: var(--muted); font-size: .92rem; max-width: 640px; margin: 0 auto; }
+    .policy-layout { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2rem; align-items: start; }
+    .policy-intro { padding: 1.5rem; background: linear-gradient(145deg, #f0f6ff, #fff); border: 1.5px solid var(--border); border-radius: var(--radius); }
+    .policy-intro h3 { font-size: 1.1rem; color: var(--navy); margin-bottom: .75rem; }
+    .policy-intro p, .policy-intro ul { font-size: .88rem; color: var(--muted); line-height: 1.7; margin-bottom: .75rem; }
+    .policy-intro ul { padding-left: 1.2rem; color: var(--text); }
+    .policy-form { background: var(--light); border: 1.5px solid var(--border); border-radius: var(--radius); padding: 1.5rem 1.35rem; box-shadow: var(--shadow); }
+    .policy-form label { display: block; font-size: .78rem; font-weight: 700; color: var(--navy); text-transform: uppercase; letter-spacing: .05em; margin-bottom: .35rem; margin-top: 1rem; }
+    .policy-form label:first-of-type { margin-top: 0; }
+    .policy-form label .req { color: #c0392b; }
+    .policy-form input, .policy-form select, .policy-form textarea { width: 100%; padding: .75rem .9rem; border: 1.5px solid var(--border); border-radius: 10px; font-family: inherit; font-size: .95rem; background: #fff; }
+    .policy-form textarea { min-height: 100px; resize: vertical; }
+    .policy-form input:focus, .policy-form select:focus, .policy-form textarea:focus { outline: none; border-color: var(--sky); box-shadow: 0 0 0 3px rgba(46,134,222,.12); }
+    .policy-form .field-hint { font-size: .72rem; color: var(--muted); margin-top: .25rem; font-weight: 400; text-transform: none; letter-spacing: 0; }
+    .policy-row { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+    .policy-consent { display: flex; align-items: flex-start; gap: .6rem; margin-top: 1.1rem; font-size: .8rem; color: var(--muted); line-height: 1.5; text-transform: none; font-weight: 400; }
+    .policy-consent input { width: auto; margin-top: .2rem; flex-shrink: 0; }
+    .policy-submit { width: 100%; margin-top: 1.25rem; padding: .9rem; background: linear-gradient(135deg, var(--navy), var(--blue)); color: #fff; border: none; border-radius: 50px; font-size: 1rem; font-weight: 700; cursor: pointer; min-height: 48px; }
+    .policy-submit:disabled { opacity: .55; cursor: not-allowed; }
+    .policy-status { margin-top: 1rem; padding: .85rem 1rem; border-radius: 10px; font-size: .88rem; display: none; }
+    .policy-status.show { display: block; }
+    .policy-status.ok { background: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+    .policy-status.err { background: #f8d7da; color: #721c24; border: 1px solid #f5c6cb; }
+    .policy-status.warn { background: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
+    .policy-db-banner { max-width: 1000px; margin: 0 auto 1.5rem; padding: .9rem 1.1rem; background: #fff8e1; border: 1px solid var(--gold); border-radius: var(--radius); font-size: .82rem; color: #5d4037; display: none; }
+    .policy-db-banner.show { display: block; }
+    .policy-highlight-box { margin-bottom: 2rem; padding: 1.35rem 1.5rem; background: linear-gradient(135deg, #fff8e6, #fff); border: 1.5px solid var(--gold); border-radius: var(--radius); font-size: .9rem; color: #4a3f2a; line-height: 1.75; }
+    .policy-highlight-box strong { color: var(--navy); }
+    #policy-highlights { margin-bottom: 2.5rem; }
+    #policy-highlights h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: .35rem; }
+    #policy-highlights .ph-sub { font-size: .82rem; color: var(--muted); margin-bottom: 1.1rem; }
+    .highlights-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+    .highlight-card { background: #fff; border: 1.5px solid var(--border); border-left: 4px solid var(--saffron); border-radius: var(--radius); padding: 1.15rem 1.2rem; box-shadow: var(--shadow); }
+    .highlight-card .hc-area { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--sky); margin-bottom: .4rem; }
+    .highlight-card .hc-change { font-size: .92rem; font-weight: 600; color: var(--navy); line-height: 1.45; margin-bottom: .5rem; }
+    .highlight-card .hc-reason { font-size: .8rem; color: var(--muted); line-height: 1.55; }
+    .highlight-card .hc-meta { font-size: .7rem; color: #888; margin-top: .6rem; }
+    .highlights-empty, .highlights-loading { text-align: center; padding: 1.5rem; font-size: .88rem; color: var(--muted); background: var(--light); border-radius: var(--radius); border: 1px dashed var(--border); }
+    footer { background: var(--navy); color: rgba(255,255,255,.75); padding: 2rem 1.5rem 1.25rem; font-size: .84rem; }
+    .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; align-items: center; }
+    footer a { color: var(--gold); text-decoration: none; font-weight: 600; }
+    .mobile-bottom-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 9997; background: #fff; border-top: 1px solid var(--border); padding: .4rem .6rem calc(.4rem + env(safe-area-inset-bottom)); box-shadow: 0 -4px 20px rgba(0,0,0,.08); flex-direction: row; align-items: stretch; gap: .35rem; height: auto; max-height: 64px; }
+    .mobile-bottom-bar a { flex: 1; display: flex; align-items: center; justify-content: center; gap: .3rem; padding: .6rem .35rem; border-radius: 10px; font-size: .74rem; font-weight: 700; text-decoration: none; min-height: 44px; max-height: 52px; line-height: 1.2; text-align: center; }
+    .mbb-wa { background: var(--green); color: #fff; }
+    .mbb-home { background: var(--light); color: var(--navy); border: 1.5px solid var(--border); }
+    .mbb-active { background: var(--navy); color: #fff; }
+    @media (max-width: 900px) {
+      .nav-links, .nav-inner > .wa-btn { display: none; }
+      .nav-actions { display: flex; }
+      .nav-wa-compact { display: flex; }
+      .menu-toggle { display: flex; }
+      .nav-inner { padding: .6rem .85rem; }
+      .logo-text .tagline { display: none; }
+      .mobile-bottom-bar { display: flex; }
+      body { padding-bottom: calc(60px + env(safe-area-inset-bottom)); }
+      main { padding: 2rem 1rem 2.5rem; }
+      .policy-layout { grid-template-columns: 1fr; }
+      .highlights-grid { grid-template-columns: 1fr; }
+      .topbar { padding: .35rem .75rem; justify-content: center; }
+      .topbar span { display: none; }
+    }
+    @media (max-width: 480px) {
+      .policy-row { grid-template-columns: 1fr; }
+      .policy-form { padding: 1.15rem 1rem; }
+      .mobile-bottom-bar a { font-size: .68rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="tricolor-bar"></div>
+<div class="topbar">
+  <span>🇮🇳 Policy Voice — The Samaritan · DnD</span>
+  <a href="https://wa.me/917006680923?text=Policy%20Voice%20%E2%80%94%20my%20proposed%20policy%20change%3A%20" target="_blank" rel="noopener">💬 +91 70066 80923</a>
+</div>
+
+<div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <span class="drawer-title">Navigate</span>
+      <button type="button" class="drawer-close" id="drawer-close" aria-label="Close menu">✕</button>
+    </div>
+    <ul class="drawer-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#finder">Find My Path</a></li>
+      <li><a href="index.html#about">About Us</a></li>
+      <li><a href="policy-voice.html" class="active">Policy Voice</a></li>
+      <li><a href="index.html#portals">Portals</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <a class="wa-btn drawer-wa" href="https://wa.me/917006680923?text=Policy%20Voice%20proposal" target="_blank" rel="noopener">WhatsApp The Samaritan</a>
+  </div>
+</div>
+
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a class="logo" href="index.html">
+      <div class="logo-icon">🤝</div>
+      <div class="logo-text">
+        <div class="brand">The Samaritan</div>
+        <div class="tagline">DnD · Do Not Disturb the Aam Junta</div>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#finder">Find Path</a></li>
+      <li><a href="policy-voice.html" class="active">Policy Voice</a></li>
+      <li><a href="index.html#portals">Portals</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="nav-wa-compact" href="https://wa.me/917006680923?text=Policy%20Voice%20proposal" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+    <a class="wa-btn" href="https://wa.me/917006680923?text=Policy%20Voice%20proposal" target="_blank" rel="noopener">Chat on WhatsApp</a>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="section-tag" style="background:rgba(255,255,255,.15);color:#fff;">Aam Junta → Policymakers</div>
+  <h1>Policy <span>Voice</span></h1>
+  <p>Propose a change to law, rules, or government practice. Submissions are stored securely. Selected proposals are highlighted for ministries and government agencies.</p>
+  <a class="back-link" href="index.html">← Back to The Samaritan home</a>
+</header>
+
+<main id="policy-voice">
+  <div class="container">
+    <div class="policy-highlight-box">
+      <strong>For citizens:</strong> Your submission is reviewed by The Samaritan. Not every entry is published — only those that are clear, evidence-based, and suitable for public policy dialogue.<br/>
+      <strong>For government agencies:</strong> Highlighted proposals below are curated signals of systemic gaps — intended to inform rule-making and implementation.
+    </div>
+
+    <div id="policy-highlights" aria-live="polite">
+      <h3>🏛️ Highlighted for Government Attention</h3>
+      <p class="ph-sub">Selected policy changes referred by citizens — published here for ministries and policymakers.</p>
+      <div id="policy-highlights-list" class="highlights-loading">Loading highlighted proposals…</div>
+    </div>
+
+    <div class="policy-db-banner" id="policy-db-banner" role="alert">
+      Form database not connected yet. Add your free Supabase keys to <code>samaritan-db.js</code> (see <code>POLICY-VOICE-SETUP.md</code>). Until then, send proposals via <a href="https://wa.me/917006680923?text=Policy%20Voice%20%E2%80%94%20my%20proposed%20policy%20change%3A%20" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+    </div>
+
+    <div class="policy-layout">
+      <div class="policy-intro">
+        <h3>How it works</h3>
+        <p>DnD exists because systems change when citizens name what is broken and what should replace it. Your proposal is saved to our database (Supabase). <strong>By default it is not public.</strong></p>
+        <ul>
+          <li><strong>Proposed change</strong> — which Act, rule, circular, or practice should change</li>
+          <li><strong>Reason why</strong> — facts, harm, or gaps in current law</li>
+          <li><strong>Highlighting</strong> — if selected, your proposal appears above for agencies to review</li>
+          <li>Optional contact — only if you want follow-up</li>
+        </ul>
+        <p style="margin-top:1rem;font-size:.82rem;">We are pro-government: referred highlights help policymakers hear the aam junta — not attack individuals.</p>
+      </div>
+
+      <form class="policy-form" id="policy-form" novalidate>
+        <label for="policy_area">Policy area <span class="req">*</span></label>
+        <select id="policy_area" name="policy_area" required>
+          <option value="">Select area…</option>
+          <option value="RTI & Transparency">RTI &amp; Transparency</option>
+          <option value="Consumer Protection">Consumer Protection</option>
+          <option value="Labour & Employment">Labour &amp; Employment</option>
+          <option value="Health & Medical">Health &amp; Medical</option>
+          <option value="Education">Education</option>
+          <option value="Environment">Environment</option>
+          <option value="Governance & CPGRAMS">Governance &amp; CPGRAMS</option>
+          <option value="Human Rights">Human Rights</option>
+          <option value="Anti-Corruption">Anti-Corruption</option>
+          <option value="Digital / Cyber">Digital / Cyber</option>
+          <option value="Tax & Finance">Tax &amp; Finance</option>
+          <option value="Other">Other</option>
+        </select>
+
+        <label for="proposed_change">Proposed or desired change <span class="req">*</span>
+          <span class="field-hint">Be specific: which Act, rule, circular, or practice?</span>
+        </label>
+        <textarea id="proposed_change" name="proposed_change" required minlength="20" maxlength="8000" placeholder="Example: Amend Consumer Protection Rules so e-commerce platforms must confirm refund within 7 days…"></textarea>
+
+        <label for="reason">Reason why this change is needed <span class="req">*</span>
+          <span class="field-hint">Facts, harm, or examples — not abuse of individuals.</span>
+        </label>
+        <textarea id="reason" name="reason" required minlength="20" maxlength="8000" placeholder="Who is affected, what failed, and what justice would look like…"></textarea>
+
+        <div class="policy-row">
+          <div>
+            <label for="submitter_name">Your name <span class="field-hint">(optional)</span></label>
+            <input type="text" id="submitter_name" name="submitter_name" maxlength="120" autocomplete="name" />
+          </div>
+          <div>
+            <label for="state_ut">State / UT <span class="field-hint">(optional)</span></label>
+            <input type="text" id="state_ut" name="state_ut" maxlength="80" placeholder="e.g. West Bengal" />
+          </div>
+        </div>
+        <div class="policy-row">
+          <div>
+            <label for="email">Email <span class="field-hint">(optional)</span></label>
+            <input type="email" id="email" name="email" maxlength="160" autocomplete="email" />
+          </div>
+          <div>
+            <label for="phone">Phone <span class="field-hint">(optional)</span></label>
+            <input type="tel" id="phone" name="phone" maxlength="20" autocomplete="tel" placeholder="+91…" />
+          </div>
+        </div>
+
+        <label class="policy-consent">
+          <input type="checkbox" id="consent" name="consent" required />
+          <span>I agree this proposal may be stored, reviewed, and — if selected — <strong>highlighted on this website</strong> for government agencies. I will not submit defamatory or false content. <span class="req">*</span></span>
+        </label>
+
+        <button type="submit" class="policy-submit" id="policy-submit">Submit to Policy Database</button>
+        <div class="policy-status" id="policy-status" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>© 2026 The Samaritan · DnD · <a href="index.html">Home</a></span>
+    <a href="https://wa.me/917006680923">📱 +91 70066 80923</a>
+  </div>
+</footer>
+
+<nav class="mobile-bottom-bar" aria-label="Quick navigation">
+  <a class="mbb-home" href="index.html">🏠 Home</a>
+  <a class="mbb-active" href="policy-voice.html">🏛️ Policy</a>
+  <a class="mbb-wa" href="https://wa.me/917006680923?text=Policy%20Voice%20proposal" target="_blank" rel="noopener">WhatsApp</a>
+</nav>
+
+<script src="samaritan-db.js"></script>
+<script src="policy-form.js"></script>
+<script>
+  const drawer = document.getElementById('mobile-drawer');
+  const drawerPanel = drawer?.querySelector('.drawer-panel');
+  const menuToggle = document.getElementById('menu-toggle');
+  const drawerClose = document.getElementById('drawer-close');
+  let menuScrollY = 0;
+  function closeMenu() {
+    const wasOpen = drawer?.classList.contains('open');
+    document.body.classList.remove('menu-open');
+    document.body.style.top = '';
+    if (wasOpen) window.scrollTo(0, menuScrollY);
+    drawer?.classList.remove('open');
+    drawer?.setAttribute('aria-hidden', 'true');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    return wasOpen;
+  }
+  function openMenu() {
+    menuScrollY = window.scrollY;
+    document.body.classList.add('menu-open');
+    document.body.style.top = `-${menuScrollY}px`;
+    drawer?.classList.add('open');
+    drawer?.setAttribute('aria-hidden', 'false');
+    menuToggle?.setAttribute('aria-expanded', 'true');
+  }
+  menuToggle?.addEventListener('click', () => drawer?.classList.contains('open') ? closeMenu() : openMenu());
+  drawerClose?.addEventListener('click', closeMenu);
+  drawer?.addEventListener('click', e => { if (e.target === drawer) closeMenu(); });
+  drawerPanel?.addEventListener('click', e => e.stopPropagation());
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+</script>
+</body>
+</html>

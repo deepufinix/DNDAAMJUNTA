@@ -50,9 +50,9 @@ GitHub owner: **deepufinix**
 
 ## Policy Voice form (database)
 
-Citizens submit **proposed policy changes** at `#policy-voice`. Data is stored in **Supabase** (free, minimal setup — no backend server).
+Citizens submit **proposed policy changes** at **`policy-voice.html`**. Data is stored in **Supabase** (free, minimal setup — no backend server).
 
-**Selected proposals** can be marked `highlighted = true` in Supabase; they appear on the main site under **Highlighted for Government Attention** for ministries and agencies.
+**Selected proposals** can be marked `highlighted = true` in Supabase; they appear on the Policy Voice page under **Highlighted for Government Attention** for ministries and agencies.
 
 Full steps: **`POLICY-VOICE-SETUP.md`** (~5 minutes).
 
@@ -63,7 +63,7 @@ Full steps: **`POLICY-VOICE-SETUP.md`** (~5 minutes).
 3. Go to **Project Settings → API** and copy:
    - Project URL  
    - `anon` `public` key (safe for the website with Row Level Security enabled)
-4. Edit `config.js` in this folder:
+4. Edit `samaritan-db.js` in this folder (see `POLICY-VOICE-SETUP.md`):
 
 ```javascript
 window.SAMARITAN_DB = {
@@ -74,7 +74,7 @@ window.SAMARITAN_DB = {
 
 5. Push to GitHub. View submissions in Supabase **Table Editor → policy_proposals**.
 
-Until `config.js` is filled, the form shows a banner and suggests WhatsApp (+91 70066 80923).
+Until `samaritan-db.js` is filled, the form shows a banner and suggests WhatsApp (+91 70066 80923).
 
 **Security:** Visitors can **insert** proposals and **read highlighted rows only**. All other rows are admin-only in the Supabase dashboard.
 
@@ -85,12 +85,12 @@ Until `config.js` is filled, the form shows a banner and suggests WhatsApp (+91 
 ```bash
 cd "/Users/soumyadeepdas/Documents/DND SAMARITAN "
 python3 -m http.server 8080
-# open http://localhost:8080#policy-voice
+# open http://localhost:8080/policy-voice.html
 ```
 
 Or use Node: `npx serve .`
 
-Files: `index.html`, `policy-form.js`, `config.js`, `supabase-schema.sql`
+Files: `index.html`, `policy-voice.html`, `policy-form.js`, `samaritan-db.js`, `supabase-schema.sql`
 
 ## License
 

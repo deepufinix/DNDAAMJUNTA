@@ -29,7 +29,7 @@ window.SAMARITAN_DB = {
 
 ## 4. Test
 
-1. Open [Policy Voice](https://deepufinix.github.io/DNDAAMJUNTA/#policy-voice).
+1. Open [Policy Voice](https://deepufinix.github.io/DNDAAMJUNTA/policy-voice.html).
 2. Submit a test proposal.
 3. In Supabase → **Table Editor** → `policy_proposals` → see the new row.
 
