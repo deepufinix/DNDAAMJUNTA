@@ -115,8 +115,7 @@
         phone: form.phone.value.trim() || null,
         state_ut: form.state_ut.value.trim() || null,
         consent: form.consent.checked,
-        user_agent: navigator.userAgent.slice(0, 500),
-        highlighted: false
+        user_agent: navigator.userAgent.slice(0, 500)
       };
 
       db = readDb();

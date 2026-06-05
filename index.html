@@ -2537,13 +2537,15 @@
   let menuScrollY = 0;
 
   function closeMenu() {
+    const wasOpen = drawer?.classList.contains('open');
     document.body.classList.remove('menu-open');
     document.body.style.top = '';
-    window.scrollTo(0, menuScrollY);
+    if (wasOpen) window.scrollTo(0, menuScrollY);
     drawer?.classList.remove('open');
     drawer?.setAttribute('aria-hidden', 'true');
     menuToggle?.setAttribute('aria-expanded', 'false');
     menuToggle?.setAttribute('aria-label', 'Open menu');
+    return wasOpen;
   }
   function openMenu() {
     menuScrollY = window.scrollY;
@@ -2594,12 +2596,19 @@
       const target = document.querySelector(href);
       if (!target) return;
       e.preventDefault();
-      closeMenu();
+      const menuWasOpen = closeMenu();
       const navH = document.getElementById('main-nav')?.offsetHeight || 64;
       const isMobile = window.matchMedia('(max-width: 900px)').matches;
       const extra = isMobile ? 8 : 12;
-      const top = target.getBoundingClientRect().top + window.scrollY - navH - extra;
-      window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      function scrollToTarget() {
+        const top = target.getBoundingClientRect().top + window.scrollY - navH - extra;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      }
+      if (menuWasOpen) {
+        requestAnimationFrame(() => requestAnimationFrame(scrollToTarget));
+      } else {
+        scrollToTarget();
+      }
     });
   });
 
