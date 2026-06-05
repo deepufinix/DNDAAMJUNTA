@@ -16,7 +16,7 @@ Uses **[Supabase](https://supabase.com)** only — no server code, works with Gi
 
 1. **Project Settings** → **API**.
 2. Copy **Project URL** and **anon public** key.
-3. Edit `config.js` on your Mac:
+3. Edit `samaritan-db.js` on your Mac (the site loads this file; `config.js` is blocked by some ad blockers):
 
 ```javascript
 window.SAMARITAN_DB = {
@@ -25,7 +25,7 @@ window.SAMARITAN_DB = {
 };
 ```
 
-4. Upload `config.js` to GitHub (repo `deepufinix/DNDAAMJUNTA`) or `git push`.
+4. Upload `samaritan-db.js` to GitHub (repo `deepufinix/DNDAAMJUNTA`) or `git push`.
 
 ## 4. Test
 

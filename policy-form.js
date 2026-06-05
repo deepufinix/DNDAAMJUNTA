@@ -9,15 +9,18 @@
   const submitBtn = document.getElementById('policy-submit');
   const highlightsList = document.getElementById('policy-highlights-list');
 
-  const cfg = window.SAMARITAN_DB || {};
-  const url = (cfg.supabaseUrl || '').replace(/\/$/, '');
-  const key = cfg.supabaseAnonKey || '';
-  const dbReady = Boolean(url && key);
+  function readDb() {
+    const cfg = window.SAMARITAN_DB || {};
+    const url = (cfg.supabaseUrl || '').replace(/\/$/, '');
+    const key = cfg.supabaseAnonKey || '';
+    return { url: url, key: key, ready: Boolean(url && key) };
+  }
 
-  if (banner && !dbReady) banner.classList.add('show');
+  let db = readDb();
+  if (banner && !db.ready) banner.classList.add('show');
 
-  function apiHeaders() {
-    return { apikey: key, Authorization: 'Bearer ' + key };
+  function apiHeaders(dbCfg) {
+    return { apikey: dbCfg.key, Authorization: 'Bearer ' + dbCfg.key };
   }
 
   function showStatus(msg, type) {
@@ -43,7 +46,10 @@
   async function loadHighlights() {
     if (!highlightsList) return;
 
-    if (!dbReady) {
+    db = readDb();
+    if (banner) banner.classList.toggle('show', !db.ready);
+
+    if (!db.ready) {
       highlightsList.className = 'highlights-empty';
       highlightsList.innerHTML =
         'Highlighted proposals will appear here once the database is connected. ' +
@@ -53,13 +59,13 @@
 
     try {
       const q =
-        url +
+        db.url +
         '/rest/v1/policy_proposals?highlighted=eq.true' +
         '&order=highlighted_at.desc.nullslast,created_at.desc' +
         '&limit=12' +
         '&select=policy_area,proposed_change,reason,state_ut,created_at,highlighted_at';
 
-      const res = await fetch(q, { headers: apiHeaders() });
+      const res = await fetch(q, { headers: apiHeaders(db) });
       if (!res.ok) throw new Error('Could not load highlights');
 
       const rows = await res.json();
@@ -113,9 +119,10 @@
         highlighted: false
       };
 
-      if (!dbReady) {
+      db = readDb();
+      if (!db.ready) {
         showStatus(
-          'Database not connected. WhatsApp your proposal to +91 70066 80923, or complete the 5-minute Supabase setup in POLICY-VOICE-SETUP.md.',
+          'Database not connected. Hard-refresh this page (Cmd+Shift+R). If it persists, check samaritan-db.js or WhatsApp +91 70066 80923.',
           'warn'
         );
         return;
@@ -126,11 +133,11 @@
       showStatus('Submitting your proposal…', 'warn');
 
       try {
-        const res = await fetch(url + '/rest/v1/policy_proposals', {
+        const res = await fetch(db.url + '/rest/v1/policy_proposals', {
           method: 'POST',
           headers: Object.assign(
             { 'Content-Type': 'application/json', Prefer: 'return=minimal' },
-            apiHeaders()
+            apiHeaders(db)
           ),
           body: JSON.stringify(payload)
         });

@@ -1,6 +1,6 @@
 /**
- * Supabase credentials — fill after setup (see README & supabase-schema.sql).
- * Leave empty until ready; the form will show a setup notice.
+ * Supabase credentials — copy these values to samaritan-db.js (website loads that file).
+ * config.js is blocked by some ad blockers; samaritan-db.js is used on the live site.
  */
 window.SAMARITAN_DB = {
   supabaseUrl: 'https://hgqchodhjpzbhjvpcsda.supabase.co',
