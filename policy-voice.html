@@ -26,7 +26,7 @@
     .tricolor-bar { height: 4px; background: linear-gradient(to right, #FF9933 33.33%, #FFF 33.33% 66.66%, #138808 66.66%); }
     .topbar { background: var(--navy); color: #ccd6f6; font-size: .78rem; display: flex; justify-content: space-between; align-items: center; padding: .45rem 2rem; flex-wrap: wrap; gap: .5rem; }
     .topbar a { color: var(--gold); text-decoration: none; font-weight: 600; }
-    nav { background: var(--white); border-bottom: 3px solid var(--saffron); position: sticky; top: 0; z-index: 999; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
+    #main-nav { background: var(--white); border-bottom: 3px solid var(--saffron); position: sticky; top: 0; z-index: 999; box-shadow: 0 2px 12px rgba(0,0,0,.08); }
     .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; padding: .8rem 1.5rem; flex-wrap: nowrap; gap: .75rem; }
     .logo { display: flex; align-items: center; gap: .7rem; text-decoration: none; min-width: 0; flex: 1; }
     .logo-icon { width: 44px; height: 44px; background: linear-gradient(135deg, var(--navy), var(--sky)); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 1.4rem; }
@@ -106,7 +106,7 @@
     footer { background: var(--navy); color: rgba(255,255,255,.75); padding: 2rem 1.5rem 1.25rem; font-size: .84rem; }
     .footer-inner { max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; align-items: center; }
     footer a { color: var(--gold); text-decoration: none; font-weight: 600; }
-    .mobile-bottom-bar { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 9997; background: #fff; border-top: 1px solid var(--border); padding: .4rem .6rem calc(.4rem + env(safe-area-inset-bottom)); box-shadow: 0 -4px 20px rgba(0,0,0,.08); flex-direction: row; align-items: stretch; gap: .35rem; height: auto; max-height: 64px; }
+    .mobile-bottom-bar { display: none; position: fixed; top: auto; bottom: 0; left: 0; right: 0; z-index: 9997; background: #fff; border-top: 1px solid var(--border); border-bottom: none; padding: .4rem .6rem calc(.4rem + env(safe-area-inset-bottom)); box-shadow: 0 -4px 20px rgba(0,0,0,.08); flex-direction: row; align-items: stretch; gap: .35rem; height: auto; max-height: 64px; width: 100%; }
     .mobile-bottom-bar a { flex: 1; display: flex; align-items: center; justify-content: center; gap: .3rem; padding: .6rem .35rem; border-radius: 10px; font-size: .74rem; font-weight: 700; text-decoration: none; min-height: 44px; max-height: 52px; line-height: 1.2; text-align: center; }
     .mbb-wa { background: var(--green); color: #fff; }
     .mbb-home { background: var(--light); color: var(--navy); border: 1.5px solid var(--border); }
@@ -288,11 +288,11 @@
   </div>
 </footer>
 
-<nav class="mobile-bottom-bar" aria-label="Quick navigation">
+<div class="mobile-bottom-bar" role="navigation" aria-label="Quick navigation">
   <a class="mbb-home" href="index.html">🏠 Home</a>
   <a class="mbb-active" href="policy-voice.html">🏛️ Policy</a>
   <a class="mbb-wa" href="https://wa.me/917006680923?text=Policy%20Voice%20proposal" target="_blank" rel="noopener">WhatsApp</a>
-</nav>
+</div>
 
 <script src="samaritan-db.js"></script>
 <script src="policy-form.js"></script>
