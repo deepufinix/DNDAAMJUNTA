@@ -1,20 +1,24 @@
 /**
- * Policy Voice — saves proposals to Supabase table `policy_proposals`.
+ * Policy Voice — Supabase (free tier, minimal setup).
+ * Saves proposals; loads highlighted entries for government display.
  */
 (function () {
   const form = document.getElementById('policy-form');
   const banner = document.getElementById('policy-db-banner');
   const statusEl = document.getElementById('policy-status');
   const submitBtn = document.getElementById('policy-submit');
-
-  if (!form) return;
+  const highlightsList = document.getElementById('policy-highlights-list');
 
   const cfg = window.SAMARITAN_DB || {};
   const url = (cfg.supabaseUrl || '').replace(/\/$/, '');
   const key = cfg.supabaseAnonKey || '';
   const dbReady = Boolean(url && key);
 
-  if (!dbReady && banner) banner.classList.add('show');
+  if (banner && !dbReady) banner.classList.add('show');
+
+  function apiHeaders() {
+    return { apikey: key, Authorization: 'Bearer ' + key };
+  }
 
   function showStatus(msg, type) {
     if (!statusEl) return;
@@ -22,69 +26,137 @@
     statusEl.className = 'policy-status show ' + type;
   }
 
-  form.addEventListener('submit', async function (e) {
-    e.preventDefault();
+  function escapeHtml(s) {
+    const d = document.createElement('div');
+    d.textContent = s;
+    return d.innerHTML;
+  }
 
-    if (!form.checkValidity()) {
-      form.reportValidity();
-      return;
+  function formatDate(iso) {
+    try {
+      return new Date(iso).toLocaleDateString('en-IN', { year: 'numeric', month: 'short', day: 'numeric' });
+    } catch {
+      return '';
     }
+  }
 
-    const payload = {
-      policy_area: form.policy_area.value.trim(),
-      proposed_change: form.proposed_change.value.trim(),
-      reason: form.reason.value.trim(),
-      submitter_name: form.submitter_name.value.trim() || null,
-      email: form.email.value.trim() || null,
-      phone: form.phone.value.trim() || null,
-      state_ut: form.state_ut.value.trim() || null,
-      consent: form.consent.checked,
-      user_agent: navigator.userAgent.slice(0, 500)
-    };
+  async function loadHighlights() {
+    if (!highlightsList) return;
 
     if (!dbReady) {
-      showStatus(
-        'Database is not connected. Please WhatsApp your proposal to +91 70066 80923, or ask the site admin to configure config.js.',
-        'warn'
-      );
+      highlightsList.className = 'highlights-empty';
+      highlightsList.innerHTML =
+        'Highlighted proposals will appear here once the database is connected. ' +
+        'Citizens can still submit via the form (after setup) or <a href="https://wa.me/917006680923?text=Policy%20Voice%20proposal" target="_blank" rel="noopener noreferrer">WhatsApp</a>.';
       return;
     }
 
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Saving…';
-    showStatus('Submitting your proposal…', 'warn');
-
     try {
-      const res = await fetch(url + '/rest/v1/policy_proposals', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          apikey: key,
-          Authorization: 'Bearer ' + key,
-          Prefer: 'return=minimal'
-        },
-        body: JSON.stringify(payload)
-      });
+      const q =
+        url +
+        '/rest/v1/policy_proposals?highlighted=eq.true' +
+        '&order=highlighted_at.desc.nullslast,created_at.desc' +
+        '&limit=12' +
+        '&select=policy_area,proposed_change,reason,state_ut,created_at,highlighted_at';
 
-      if (!res.ok) {
-        const errText = await res.text();
-        throw new Error(errText || 'Server returned ' + res.status);
+      const res = await fetch(q, { headers: apiHeaders() });
+      if (!res.ok) throw new Error('Could not load highlights');
+
+      const rows = await res.json();
+      if (!rows.length) {
+        highlightsList.className = 'highlights-empty';
+        highlightsList.innerHTML =
+          'No highlighted proposals yet. Submit yours below — selected entries will be published here for government agencies.';
+        return;
       }
 
-      form.reset();
-      showStatus(
-        'Thank you. Your policy proposal is saved in our database. The Samaritan may contact you if you left contact details.',
-        'ok'
-      );
-    } catch (err) {
-      console.error('Policy submit error:', err);
-      showStatus(
-        'Could not save right now. Please try again or WhatsApp +91 70066 80923 with your proposal.',
-        'err'
-      );
-    } finally {
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Submit to Policy Database';
+      highlightsList.className = 'highlights-grid';
+      highlightsList.innerHTML = rows
+        .map(function (r) {
+          const meta = [r.state_ut, formatDate(r.highlighted_at || r.created_at)].filter(Boolean).join(' · ');
+          return (
+            '<article class="highlight-card">' +
+            '<div class="hc-area">' + escapeHtml(r.policy_area) + '</div>' +
+            '<div class="hc-change">' + escapeHtml(r.proposed_change) + '</div>' +
+            '<div class="hc-reason">' + escapeHtml(r.reason) + '</div>' +
+            (meta ? '<div class="hc-meta">' + escapeHtml(meta) + '</div>' : '') +
+            '</article>'
+          );
+        })
+        .join('');
+    } catch (e) {
+      console.error('Highlights load error:', e);
+      highlightsList.className = 'highlights-empty';
+      highlightsList.textContent = 'Could not load highlights. Proposals can still be submitted below.';
     }
-  });
+  }
+
+  if (form) {
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+
+      const payload = {
+        policy_area: form.policy_area.value.trim(),
+        proposed_change: form.proposed_change.value.trim(),
+        reason: form.reason.value.trim(),
+        submitter_name: form.submitter_name.value.trim() || null,
+        email: form.email.value.trim() || null,
+        phone: form.phone.value.trim() || null,
+        state_ut: form.state_ut.value.trim() || null,
+        consent: form.consent.checked,
+        user_agent: navigator.userAgent.slice(0, 500),
+        highlighted: false
+      };
+
+      if (!dbReady) {
+        showStatus(
+          'Database not connected. WhatsApp your proposal to +91 70066 80923, or complete the 5-minute Supabase setup in POLICY-VOICE-SETUP.md.',
+          'warn'
+        );
+        return;
+      }
+
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Saving…';
+      showStatus('Submitting your proposal…', 'warn');
+
+      try {
+        const res = await fetch(url + '/rest/v1/policy_proposals', {
+          method: 'POST',
+          headers: Object.assign(
+            { 'Content-Type': 'application/json', Prefer: 'return=minimal' },
+            apiHeaders()
+          ),
+          body: JSON.stringify(payload)
+        });
+
+        if (!res.ok) {
+          const errText = await res.text();
+          throw new Error(errText || 'Server returned ' + res.status);
+        }
+
+        form.reset();
+        showStatus(
+          'Thank you. Your proposal is saved. If selected, it will be highlighted on this page for government agencies to review.',
+          'ok'
+        );
+      } catch (err) {
+        console.error('Policy submit error:', err);
+        showStatus(
+          'Could not save right now. Try again or WhatsApp +91 70066 80923 with your proposal.',
+          'err'
+        );
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Submit to Policy Database';
+      }
+    });
+  }
+
+  loadHighlights();
 })();

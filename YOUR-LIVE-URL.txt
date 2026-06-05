@@ -1,0 +1,12 @@
+THE SAMARITAN — LIVE SITE
+=========================
+
+Owner: deepufinix
+
+LIVE WEBSITE (bookmark & share):
+  https://deepufinix.github.io/DNDAAMJUNTA/
+
+CODE REPO (Safari / GitHub):
+  https://github.com/deepufinix/DNDAAMJUNTA
+
+Git push username: deepufinix

@@ -6,9 +6,9 @@ Public-interest grievance navigation for India — RTI, CPGRAMS, e-Jagriti, NHRC
 
 ## GitHub Pages (free hosting)
 
-Repository: **[github.com/SoumyadeepDas/DNDAAMJUNTA](https://github.com/SoumyadeepDas/DNDAAMJUNTA)**
+Repository: **[github.com/deepufinix/DNDAAMJUNTA](https://github.com/deepufinix/DNDAAMJUNTA)**
 
-Your GitHub username is **SoumyadeepDas** (not `soumyadeepdas`).
+GitHub owner: **deepufinix**
 
 1. Create the repo (if missing): [github.com/new](https://github.com/new) → name **DNDAAMJUNTA** → Public → Create (no README).
 
@@ -17,12 +17,12 @@ Your GitHub username is **SoumyadeepDas** (not `soumyadeepdas`).
    cd "/Users/soumyadeepdas/Documents/DND SAMARITAN "
    git push -u origin main
    ```
-   - **Username:** `SoumyadeepDas`
+   - **Username:** `deepufinix`
    - **Password:** Personal Access Token (`ghp_...`) — not your GitHub password
 
 3. **Settings → Pages** → Branch **main** → folder **/** (root)
 
-4. Live site: **https://soumyadeepdas.github.io/DNDAAMJUNTA/**
+4. Live site: **https://deepufinix.github.io/DNDAAMJUNTA/**
 
 ### Custom domain (after you register)
 
@@ -50,9 +50,13 @@ Your GitHub username is **SoumyadeepDas** (not `soumyadeepdas`).
 
 ## Policy Voice form (database)
 
-Citizens can submit **proposed policy changes** and **reasons** at `#policy-voice` on the site. Data is stored in **Supabase** (free PostgreSQL).
+Citizens submit **proposed policy changes** at `#policy-voice`. Data is stored in **Supabase** (free, minimal setup — no backend server).
 
-### One-time Supabase setup (~10 minutes)
+**Selected proposals** can be marked `highlighted = true` in Supabase; they appear on the main site under **Highlighted for Government Attention** for ministries and agencies.
+
+Full steps: **`POLICY-VOICE-SETUP.md`** (~5 minutes).
+
+### One-time Supabase setup
 
 1. Create a free project at [supabase.com](https://supabase.com).
 2. Open **SQL Editor** → run the full script in `supabase-schema.sql`.
@@ -72,7 +76,9 @@ window.SAMARITAN_DB = {
 
 Until `config.js` is filled, the form shows a banner and suggests WhatsApp (+91 70066 80923).
 
-**Security:** Anonymous users can only **insert** rows (with consent). They cannot read others’ submissions. You review data in the Supabase dashboard.
+**Security:** Visitors can **insert** proposals and **read highlighted rows only**. All other rows are admin-only in the Supabase dashboard.
+
+**To highlight for govt:** Table Editor → set `highlighted` to `true` on a row.
 
 ## Local preview
 

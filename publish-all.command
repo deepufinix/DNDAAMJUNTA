@@ -4,9 +4,9 @@ set -e
 cd "$(dirname "$0")"
 
 REPO="DNDAAMJUNTA"
-USER="SoumyadeepDas"
+USER="deepufinix"
 ORIGIN="https://github.com/${USER}/${REPO}.git"
-SITE="https://soumyadeepdas.github.io/${REPO}/"
+SITE="https://deepufinix.github.io/${REPO}/"
 
 clear
 echo "=============================================="
@@ -46,6 +46,6 @@ echo "  1. ${ORIGIN}"
 echo "  2. Settings → Pages"
 echo "  3. Source: GitHub Actions  (or branch main / root)"
 echo "  4. Open: ${SITE}"
-echo "  (lowercase soumyadeepdas in URL — required)"
+echo "  Live URL: https://deepufinix.github.io/DNDAAMJUNTA/"
 echo "=============================================="
 read -p "Press Enter to close..."

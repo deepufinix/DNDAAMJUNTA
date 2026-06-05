@@ -13,8 +13,14 @@ create table if not exists public.policy_proposals (
   state_ut text,
   consent boolean not null default false,
   user_agent text,
-  status text not null default 'new'
+  status text not null default 'new',
+  highlighted boolean not null default false,
+  highlighted_at timestamptz
 );
+
+-- If table already exists, run only these lines:
+-- alter table public.policy_proposals add column if not exists highlighted boolean not null default false;
+-- alter table public.policy_proposals add column if not exists highlighted_at timestamptz;
 
 comment on table public.policy_proposals is 'Aam Junta policy change proposals from The Samaritan website';
 
@@ -37,12 +43,13 @@ create policy "anon_insert_policy_proposals"
     and char_length(reason) >= 20
   );
 
--- No public read — view submissions in Supabase Dashboard only
-create policy "no_public_select"
+-- Public can read only proposals marked highlighted (for website display)
+drop policy if exists "no_public_select" on public.policy_proposals;
+create policy "anon_read_highlighted"
   on public.policy_proposals
   for select
   to anon
-  using (false);
+  using (highlighted = true);
 
 -- Authenticated admins (your Supabase login) can read all rows
 create policy "authenticated_select_all"

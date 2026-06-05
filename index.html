@@ -11,8 +11,8 @@
   <meta property="og:title" content="The Samaritan — Grievance Help for Every Indian" />
   <meta property="og:description" content="DnD: Do Not Disturb the Aam Junta. Free guidance on RTI, CPGRAMS, e-Jagriti, NHRC. WhatsApp +91 70066 80923." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://soumyadeepdas.github.io/DNDAAMJUNTA/" />
-  <link rel="canonical" href="https://soumyadeepdas.github.io/DNDAAMJUNTA/" />
+  <meta property="og:url" content="https://deepufinix.github.io/DNDAAMJUNTA/" />
+  <link rel="canonical" href="https://deepufinix.github.io/DNDAAMJUNTA/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
   <style>
@@ -978,6 +978,88 @@
     }
     .policy-db-banner.show { display: block; }
 
+    .policy-highlight-box {
+      max-width: 1000px;
+      margin: 0 auto 2rem;
+      padding: 1.35rem 1.5rem;
+      background: linear-gradient(135deg, #fff8e6, #fff);
+      border: 1.5px solid var(--gold);
+      border-radius: var(--radius);
+      font-size: .9rem;
+      color: #4a3f2a;
+      line-height: 1.75;
+    }
+    .policy-highlight-box strong { color: var(--navy); }
+
+    #policy-highlights {
+      max-width: 1000px;
+      margin: 0 auto 2.5rem;
+    }
+    #policy-highlights h3 {
+      font-size: 1.05rem;
+      color: var(--navy);
+      margin-bottom: .35rem;
+      display: flex;
+      align-items: center;
+      gap: .5rem;
+    }
+    #policy-highlights .ph-sub {
+      font-size: .82rem;
+      color: var(--muted);
+      margin-bottom: 1.1rem;
+    }
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1rem;
+    }
+    .highlight-card {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-left: 4px solid var(--saffron);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      box-shadow: var(--shadow);
+    }
+    .highlight-card .hc-area {
+      font-size: .72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      color: var(--sky);
+      margin-bottom: .4rem;
+    }
+    .highlight-card .hc-change {
+      font-size: .92rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.45;
+      margin-bottom: .5rem;
+    }
+    .highlight-card .hc-reason {
+      font-size: .8rem;
+      color: var(--muted);
+      line-height: 1.55;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .highlight-card .hc-meta {
+      font-size: .7rem;
+      color: #888;
+      margin-top: .6rem;
+    }
+    .highlights-empty, .highlights-loading {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: .88rem;
+      color: var(--muted);
+      background: var(--light);
+      border-radius: var(--radius);
+      border: 1px dashed var(--border);
+    }
+
     /* ── PRICING ── */
     #pricing { background: var(--navy); color: #fff; }
     #pricing .section-tag { background: rgba(255,255,255,.12); color: #fff; }
@@ -1390,23 +1472,35 @@
     <div class="section-header">
       <div class="section-tag">Aam Junta → Policymakers</div>
       <h2>Policy Voice — What Should Change?</h2>
-      <p>Tell us the law, rule, or government practice you want improved. We document proposals for research and, where appropriate, share with policymakers.</p>
+      <p>Propose a change to law, rules, or government practice. Submissions are stored in our secure database. <strong>Selected proposals are highlighted on this website</strong> so ministries and government agencies can take note — with facts, reasons, and the change citizens are asking for.</p>
+    </div>
+
+    <div class="policy-highlight-box">
+      <strong>For citizens:</strong> Your submission is reviewed by The Samaritan. Not every entry is published — only those that are clear, evidence-based, and suitable for public policy dialogue.<br/>
+      <strong>For government agencies:</strong> The section below lists <em>highlighted</em> proposals referred from the aam junta. These are curated signals of systemic gaps — not personal disputes — intended to inform rule-making and implementation.
+    </div>
+
+    <div id="policy-highlights" aria-live="polite">
+      <h3>🏛️ Highlighted for Government Attention</h3>
+      <p class="ph-sub">Selected policy changes referred by citizens — published here for ministries and policymakers.</p>
+      <div id="policy-highlights-list" class="highlights-loading">Loading highlighted proposals…</div>
     </div>
 
     <div class="policy-db-banner" id="policy-db-banner" role="alert">
-      Database connection is not configured yet. Submissions cannot be saved until <code>config.js</code> is added (see README). You may still send ideas via <a href="https://wa.me/917006680923?text=Policy%20Voice%20%E2%80%94%20my%20proposed%20policy%20change%3A%20" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
+      Form database not connected yet. Add your free Supabase keys to <code>config.js</code> (5-minute setup — see <code>POLICY-VOICE-SETUP.md</code>). Until then, send proposals via <a href="https://wa.me/917006680923?text=Policy%20Voice%20%E2%80%94%20my%20proposed%20policy%20change%3A%20" target="_blank" rel="noopener noreferrer">WhatsApp</a>.
     </div>
 
     <div class="policy-layout">
       <div class="policy-intro">
-        <h3>Why we collect this</h3>
-        <p>DnD exists because systems change when citizens name what is broken and what should replace it. Your proposal is stored securely in our database — not posted publicly by default.</p>
+        <h3>How it works</h3>
+        <p>DnD exists because systems change when citizens name what is broken and what should replace it. Your proposal is saved to our database (Supabase — free, secure). <strong>By default it is not public.</strong></p>
         <ul>
-          <li><strong>Proposed change</strong> — what you want written, amended, or enforced</li>
-          <li><strong>Reason why</strong> — lived experience, harm caused, or gap in current law</li>
-          <li>Optional contact — only if you want follow-up from The Samaritan</li>
+          <li><strong>Proposed change</strong> — which Act, rule, circular, or practice should change</li>
+          <li><strong>Reason why</strong> — facts, harm, or gaps in current law</li>
+          <li><strong>Highlighting</strong> — if selected by The Samaritan, your proposal appears in <em>Highlighted for Government Attention</em> above for agencies to review</li>
+          <li>Optional contact — only if you want follow-up</li>
         </ul>
-        <p style="margin-top:1rem;font-size:.82rem;">We are pro-government: good ideas should reach the right desk, not die in a comment section.</p>
+        <p style="margin-top:1rem;font-size:.82rem;">We are pro-government: referred highlights are meant to help policymakers hear the aam junta — not to attack individuals.</p>
       </div>
 
       <form class="policy-form" id="policy-form" novalidate>
@@ -1460,7 +1554,7 @@
 
         <label class="policy-consent">
           <input type="checkbox" id="consent" name="consent" required />
-          <span>I agree this proposal may be used by The Samaritan for research and policy dialogue. I will not submit defamatory or false content. <span class="req">*</span></span>
+          <span>I agree this proposal may be stored, reviewed, and — if selected — <strong>highlighted on this website</strong> for government agencies. I will not submit defamatory or false content. <span class="req">*</span></span>
         </label>
 
         <button type="submit" class="policy-submit" id="policy-submit">Submit to Policy Database</button>
