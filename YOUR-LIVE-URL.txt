@@ -4,6 +4,9 @@ THE SAMARITAN — LIVE SITE
 Owner: deepufinix
 
 LIVE WEBSITE (bookmark & share):
+  https://aamjuntahelp.in/
+
+GitHub Pages fallback:
   https://deepufinix.github.io/DNDAAMJUNTA/
 
 CODE REPO (Safari / GitHub):

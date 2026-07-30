@@ -22,14 +22,14 @@ GitHub owner: **deepufinix**
 
 3. **Settings → Pages** → Branch **main** → folder **/** (root)
 
-4. Live site: **https://deepufinix.github.io/DNDAAMJUNTA/**
+4. Live site: **https://aamjuntahelp.in/**
 
-### Custom domain (after you register)
+### Custom domain
 
-1. Buy a domain (see availability below).
-2. Add a `CNAME` file in this repo with one line: `thesamaritan.in` (your domain).
-3. At your registrar, add DNS records GitHub shows under Pages → Custom domain.
-4. In `index.html`, uncomment and set the canonical link to your live URL.
+1. Domain: `aamjuntahelp.in`.
+2. The `CNAME` file in this repo points GitHub Pages to `aamjuntahelp.in`.
+3. At GoDaddy, point the apex domain to GitHub Pages and `www` to `deepufinix.github.io`.
+4. Canonical and social URLs in the website use `https://aamjuntahelp.in`.
 
 ## Domain availability (checked via WHOIS)
 
